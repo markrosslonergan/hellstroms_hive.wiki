@@ -1,4 +1,13 @@
 ### Building and compiling
+The following environment on the uboone gpvms is guaranteed to work with the latest versions of hellstroms_hive. In general you have quite a bit of flexibility and you should be able to get it working under most versions of root/cmake/gcc. 
+
+`source /grid/fermiapp/products/uboone/setup_uboone.sh`  
+`setup ninja v1_6_0`  
+`setup uboonecode v06_26_01_13 -qe10:prof`  
+`setup gallery v1_03_08 -qe10:nu:prof`  
+`setup cmake v3_7_1`  
+`setup gcc v6_4_0`  
+`setup root v6_12_04e -q e15:prof`  
 
 ### The input XML configuration file (--xml or -x)
 
