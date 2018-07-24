@@ -1,4 +1,4 @@
-### Building and compiling
+## Building and compiling
 The following environment on the uboone gpvms is guaranteed to work with the latest versions of hellstroms_hive. In general you have quite a bit of flexibility and you should be able to get it working under most versions of root/cmake/gcc. 
 
 `source /grid/fermiapp/products/uboone/setup_uboone.sh`  
@@ -7,13 +7,21 @@ The following environment on the uboone gpvms is guaranteed to work with the lat
 `setup gallery v1_03_08 -qe10:nu:prof`  
 `setup cmake v3_7_1`  
 `setup gcc v6_4_0`  
-`setup root v6_12_04e -q e15:prof`  
+`setup root v6_12_04e -q e15:prof`   
+
+Inside the `deltarad/` folder is a usual source (.cxx) `src/`  include (.h) `inc/` and `build/` folder structure. The following should be all that's needed to build the core program;  
+
+`cd build`  
+`cmake ..`   
+`make`   
+
+with the resulting executable being generated in `/build/src/`. 
 
 ## bdt_flow: What defines each stage of the analysis.
 
+## bdt_file: The core working class of DeltaRad
 
-## bdt_file: The core class of DeltaRad
-### Precalculating friend trees
+### Pre-calculating friend trees (bdt_precalc)
 
 ## Running Modes (--option or -o)
 This command line argument defines the main process that is run upon execution of the `deltarad` executable. The purpose of many can be gleamed from the name. Clicking on each mode below will bring you to a page describing the main classes, how they are called, and any other specific info you might need to modify the analysis. 
@@ -30,3 +38,5 @@ This command line argument defines the main process that is run upon execution o
 10. --option **[precalc](https://github.com/markrosslonergan/hellstroms_hive/wiki/DeltaRad:-Option-precalc)**
 
 ### The input XML configuration file (--xml or -x)
+
+## A simple example program: deltarad_example.cxx
