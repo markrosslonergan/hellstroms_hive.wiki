@@ -9,7 +9,13 @@ The following environment on the uboone gpvms is guaranteed to work with the lat
 `setup gcc v6_4_0`  
 `setup root v6_12_04e -q e15:prof`  
 
-### Running Modes (--option or -o)
+## bdt_flow: What defines each stage of the analysis.
+
+
+## bdt_file: The core class of DeltaRad
+### Precalculating friend trees
+
+## Running Modes (--option or -o)
 This command line argument defines the main process that is run upon execution of the `deltarad` executable. The purpose of many can be gleamed from the name. Clicking on each mode below will bring you to a page describing the main classes, how they are called, and any other specific info you might need to modify the analysis. 
 
 1. --option **[vars](https://github.com/markrosslonergan/hellstroms_hive/wiki/DeltaRad:-Option-vars)**
@@ -21,5 +27,6 @@ This command line argument defines the main process that is run upon execution o
 7. --option **[eff](https://github.com/markrosslonergan/hellstroms_hive/wiki/DeltaRad:-Option-eff)**
 8. --option **[recomc](https://github.com/markrosslonergan/hellstroms_hive/wiki/DeltaRad:-Option-recomc)**
 9. --option **[datmc](https://github.com/markrosslonergan/hellstroms_hive/wiki/DeltaRad:-Option-datamc)**
+10. --option **[precalc](https://github.com/markrosslonergan/hellstroms_hive/wiki/DeltaRad:-Option-precalc)**
 
 ### The input XML configuration file (--xml or -x)
