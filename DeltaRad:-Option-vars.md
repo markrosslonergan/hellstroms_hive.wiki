@@ -12,4 +12,20 @@ Note, there must be a `var/` directory in the folder for this to work. TODO: mak
 
 If given no arguments:  
 
-`./deltarad -x example.xml -o vars`  
+`./deltarad -x example.xml -o vars`    
+
+It will run over both Cosmics and BNB BDT's for all variables (note can take a bit of time). You can specify one or the other by:
+
+`./deltarad -x example.xml -o vars --cosmic`      
+`./deltarad -x example.xml -o vars --bnb` 
+
+If you only want to plot 1 variable, you can add --number or -n 2, to plot only the second of the variables as defined in variable_list.cxx. E.g 
+
+`./deltarad -x example.xml -o vars --bnb -n 4`   
+
+Will only plot the 4th variable of the BNB BDT. 
+
+  
+
+
+
