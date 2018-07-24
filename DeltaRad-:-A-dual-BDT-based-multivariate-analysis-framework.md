@@ -49,6 +49,8 @@ This means that we have a root file called "filename", located in the directory 
 
 ### Pre-calculating friend trees (bdt_precalc)
 
+### Pre-calculating friend trees (bdt_precalc)
+
 ## Running Modes (--option or -o)
 This command line argument defines the main process that is run upon execution of the `deltarad` executable. The purpose of many can be gleamed from the name. Clicking on each mode below will bring you to a page describing the main classes, how they are called, and any other specific info you might need to modify the analysis. 
 
