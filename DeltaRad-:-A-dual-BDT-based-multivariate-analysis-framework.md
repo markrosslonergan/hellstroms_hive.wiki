@@ -18,6 +18,25 @@ Inside the `deltarad/` folder is a usual source (.cxx) `src/`  include (.h) `inc
 with the resulting executable being generated in `/build/src/`. 
 
 ## bdt_flow: What defines each stage of the analysis.
+The class bdt_flow (header only in `/inc/bdt_flow.h`) stores the _"flow"_ of the analysis. By this I mean it stores the:  
+* Topological cuts  (e.g 1 track 1 shower) 
+* Base Cuts (e.g any signal definition `nu_pdg == 11`)
+* Precuts (Pre-cuts can be used to remove badly reconstructed areas e.g reco_shower_energy[0]< 0.02)
+* Cosmic focused BDT information
+* BNB focused BDT information
+* Postcuts (We don't currently use postcuts, but they can be used post BDT to restrict the region of a variable for physically motivated reasons)
+
+Whenever you are working with a sample, be it Monte Carlo or Data, it will be associated with a bdt_flow that lets us know exactly what cut to make at what stage of the analysis. The 5 stages of the analysis are:
+
+0. Topological Cuts + Base Cuts
+1. Precuts
+2. Cosmic BDT cuts
+3. BNB BDT cuts
+4. Postcuts
+
+By using bdt_flow's no matter where we are in the code, if we ask for the sample at stage 2 we will always get the same events. Similarly we can compare completely different samples (e.g signal and BNB external) at the same stage and be confident they can be compared at face value. In many ways the `bdt_flow` amounts to simple bookkeeping of all the cuts involved (and there can be many precuts that you dont want to have to type out each time!).  
+
+Now that we have a concept of the "flow" of the analysis we need to define what we mean by a given "sample" or "dataset". This introduces the concept of 
 
 ## bdt_file: The core working class of DeltaRad
 
