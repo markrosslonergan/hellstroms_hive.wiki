@@ -18,7 +18,7 @@ Inside the `deltarad/` folder is a usual source (.cxx) `src/`  include (.h) `inc
 with the resulting executable being generated in `/build/src/`. 
 
 ## bdt_flow: What defines each stage of the analysis.
-The class bdt_flow (header only in `/inc/bdt_flow.h`) stores the _"flow"_ of the analysis. By this I mean it stores the:  
+The class bdt_flow (header only in [`/inc/bdt_flow.h`](https://github.com/markrosslonergan/hellstroms_hive/blob/master/deltaRad/inc/bdt_flow.h)) stores the _"flow"_ of the analysis. By this I mean it stores the:  
 * Topological cuts  (e.g 1 track 1 shower) 
 * Base Cuts (e.g any signal definition `nu_pdg == 11`)
 * Precuts (Pre-cuts can be used to remove badly reconstructed areas e.g reco_shower_energy[0]< 0.02)
