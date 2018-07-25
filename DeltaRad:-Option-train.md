@@ -19,4 +19,4 @@ Overtraining is a issue one must be careful with when training BDTs. Depending o
 ![Good Training](https://i.imgur.com/E0GQ4F4.png)
 ###This is an example of an overtrained BDT###
 Note how the training sample provides better rejection, the BDT has learned specifics of the exact MC events in the training sample rather than the general aspects:
-![Bad Training](https://i.imgur.com/Dr3qZfe.png)
+![Bad Training](https://i.imgur.com/2YMGUwx.png)
