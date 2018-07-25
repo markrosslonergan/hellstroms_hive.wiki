@@ -48,8 +48,7 @@ We can look into the constructor of a `bdt_file` class to learn more about how i
 This means that we have a root file called "filename", located in the directory "directory". If the root file contains many samples in different folders, then the internal folder structure can be defined in the 5th argument "rootdir" (although we dont often use this). The 3rd argument "tag" is a unique identifier chosen by you, used for bookkeeping and saving files (e.g BNBCosmics, BNBPure, IntimeCosmics ..etc..) Its important that is isn't changed during an analysis. The next argument is for plotting options in root (e.g if you want it to be filled or line plots whenever it is plotted). The second last argument is for the color to be used whenever this sample is plotted in any of the many plotting routines later. The final argument is very important, it defines what `bdt_flow` this file should follow. This way if we ask for all the events in this bdt_file at stage (3), it knows what cuts to place. Each bdt_file needs to have this bdt_flow assigned to it. 
 
 ### Pre-calculating friend trees (bdt_precalc)
-
-### Pre-calculating friend trees (bdt_precalc)
+This is not something most people should need, as I have prececomputed all necessary files, however, I will fill this out soon for anyone who needs to precalculate their own files.
 
 ## Running Modes (--option or -o)
 This command line argument defines the main process that is run upon execution of the `deltarad` executable. The purpose of many can be gleamed from the name. Clicking on each mode below will bring you to a page describing the main classes, how they are called, and any other specific info you might need to modify the analysis. 
