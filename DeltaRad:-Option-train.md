@@ -2,3 +2,5 @@ This option performs the actual training of the BDT based on the variables in `/
 
 ![](https://i.imgur.com/x53XNXY.png)
 
+A more detailed meaning of the parameters can be found in the TMVA documentation [Here](http://tmva.sourceforge.net/docu/TMVAUsersGuide.pdf).
+
