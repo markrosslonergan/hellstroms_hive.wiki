@@ -15,5 +15,8 @@ This will produce a folder containing resulting BDT weights as well as a `cosmic
 ## Overtraining: Important step.
 Overtraining is a issue one must be careful with when training BDTs. Depending on the number of events in your training sample, the correct number of trees in the forest (as defined in the xml) will vary. There is not a strict formula for choosing this a priori and one must test for each analysis (a good rule of thumb is start smaller and increase). TMVA::TMVAGui gives some tools for checking if you are overtraining. You can directly compare the "test" and "training" samples response to the BDT. If the training sample  has markedly better performance then you are overtraining the BDT on the specific details of the sample (I recommend you stick the plot into LogY axis before deciding if the samples agree as we do cut hard on the tails of these distributions). This number is summerized in the Kolmogorov-Smirnov test numbers that are overlayed on the overtraining plots, it should be nonzero closer to 1 if the samples both look like draws from the same underlying distribution:
 
-This is an example of a good, well trained BDT
-[Good Training](https://i.imgur.com/E0GQ4F4.png)
+###This is an example of a good, well trained BDT###
+![Good Training](https://i.imgur.com/E0GQ4F4.png)
+###This is an example of an overtrained BDT###
+Note how the training sample provides better rejection, the BDT has learned specifics of the exact MC events in the training sample rather than the general aspects:
+![Bad Training](https://i.imgur.com/Dr3qZfe.png)
