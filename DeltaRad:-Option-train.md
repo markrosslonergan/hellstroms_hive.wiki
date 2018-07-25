@@ -4,3 +4,10 @@ This option performs the actual training of the BDT based on the variables in `/
 
 A more detailed meaning of the parameters can be found in the TMVA documentation [Here](http://tmva.sourceforge.net/docu/TMVAUsersGuide.pdf).
 
+training can be performed by either
+`./deltarad -x default.xml -o train --cosmic`  
+`./deltarad -x default.xml -o train --bnb`  
+
+This will produce a folder containing resulting BDT weights as well as a `cosmic_TAG_training.root` root file containing an overview of the training results and input. It can be explored using a TMVA viewer with the following command: 
+
+`TMVA::TMVAGui("cosmic_TAG_training.root")`  
