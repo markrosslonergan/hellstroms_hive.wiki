@@ -30,18 +30,38 @@
     * Number of reconstructed showers that are associated to this vertex
 *  longest_asso_track_index (int)
     * The index of the longest associated track associated with this vertex
-*  reco_track_calo_dEdx = NULL
-*  reco_track_calo_dEdxnew = NULL
-*  reco_track_calo_resrange = NULL
-*  reco_track_X    = NULL
-*  reco_track_Y    = NULL
-*  reco_track_Z    = NULL
-*  reco_track_energy_new = NULL
-*  reco_track_energy_from_dEdx = NULL
-*  all_reco_tracks_dist_from_vertex = NULL
-*  all_reco_showers_dist_from_vertex = NULL
-*  all_reco_tracks_bp_dist_from_vertex = NULL
-*  all_reco_showers_bp_dist_from_vertex = NULL
+*  reco_track_displacement (double[reco_asso_tracks])
+    * Straight distance from track start to end point (cm)
+*  reco_track_energy (double[reco_asso_tracks])
+*  reco_track_energy_new_legacy (double[reco_asso_tracks])
+*  reco_track_energy_is_flipped (int[reco_asso_tracks])
+*  reco_track_energy_is_startx (double[reco_asso_tracks])
+*  reco_track_energy_is_startz (double[reco_asso_tracks])
+*  reco_track_energy_is_starty (double[reco_asso_tracks])
+*  reco_track_energy_is_endx (double[reco_asso_tracks])
+*  reco_track_energy_is_endz (double[reco_asso_tracks])
+*  reco_track_energy_is_endy (double[reco_asso_tracks])
+*  reco_track_energy_is_dirx (double[reco_asso_tracks])
+*  reco_track_energy_is_dirz (double[reco_asso_tracks])
+*  reco_track_energy_is_diry (double[reco_asso_tracks])
+*  reco_track_energy_is_vertdirx (double[reco_asso_tracks])
+*  reco_track_energy_is_vertdirz (double[reco_asso_tracks])
+*  reco_track_energy_is_vertdiry (double[reco_asso_tracks])
+*  reco_track_thetaxy (double[reco_asso_tracks])
+*  reco_track_thetaxz (double[reco_asso_tracks])
+*  reco_track_thetayz (double[reco_asso_tracks])
+*  reco_track_calo_dEdx (vector<vector<double>>*)
+*  reco_track_calo_dEdxnew (vector<vector<double>>*)
+*  reco_track_calo_resrange (vector<vector<double>>*)
+*  reco_track_X    (vector<vector<double>>*)
+*  reco_track_Y    (vector<vector<double>>*)
+*  reco_track_Z    (vector<vector<double>>*)
+*  reco_track_energy_new (vector<vector<double>>*)
+*  reco_track_energy_from_dEdx (vector<vector<double>>*)
+*  all_reco_tracks_dist_from_vertex (vector<double>*)
+*  all_reco_showers_dist_from_vertex  (vector<double>*)
+*  all_reco_tracks_bp_dist_from_vertex  (vector<double>*)
+*  all_reco_showers_bp_dist_from_vertex  (vector<double>*)
 *  closest_asso_shower_dist_to_flashzcenter = 0
 *  most_energetic_shower_index = 0
 *  second_most_energetic_shower_index = 0
