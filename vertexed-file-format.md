@@ -95,7 +95,7 @@
     * The ratio of charge of the most contributing mcobject and the total charge associated with the reco object
 *  true_track_index = NULL
 *  true_track_matched_to (int)
-    * Tells you the type of true object the reco shower was matched to( 0 mctrack, 1 mcparticle or 2 mcshower)
+    * Tells you the type of true object the reco shower was matched to(  1 mcshower, 2 mctrack, 3 mcparticle)
 *  true_track_pdg  = NULL
 *  true_track_parent_pdg = NULL
 *  true_track_ancestor_pdg = NULL
