@@ -1,4 +1,7 @@
 # Current variables
+Remember that vertex_tree has one entry per _vertex_ and not per _event_ . Thus there can be multiple vertices per event (i.e have same run_number, subrun_number and event_number)
+
+
 *  run_number   (int) 
 *  subrun_number   (int)
 *  event_number    (int)
