@@ -15,9 +15,9 @@
     * total number of PE outside of the beam gate
 *  reco_nuvertx    (double)
     * Reconstructed neutrino vertex position in X [cm]
-*  reco_nuverty   
+*  reco_nuverty   (double)
     * Reconstructed neutrino vertex position in Y [cm]
-*  reco_nuvertz    
+*  reco_nuvertz    (double)
     * Reconstructed neutrino vertex position in Z [cm]
 *  reco_nu_vtx_dist_to_closest_tpc_wall (double)
     * Distance from reconstructed neutrino vertex to closest TPC wall [cm]
