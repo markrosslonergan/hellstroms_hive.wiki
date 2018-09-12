@@ -1,12 +1,12 @@
 *  run_number   (int) 
-*  subrun_number   = 0
-*  event_number    = 0
-*  tracknumber     = 0
-*  showernumber    = 0
-*  passed_swtrigger = 0
-*  totalpe_sum     = 0
-*  totalpe_ibg_sum = 0
-*  totalpe_bbg_sum = 0
+*  subrun_number   (int)
+*  event_number    (int)
+*  tracknumber     (int) total number of reco track objects (in whole event, not just associated)
+*  showernumber    (int) same as above but for reco showers
+*  passed_swtrigger (int) pass the software trigger 
+*  totalpe_sum     (double) total number of Photo Electrons
+*  totalpe_ibg_sum (double) total number of PE in the beam gate
+*  totalpe_bbg_sum (double) total number of PE outside of the beam gate
 *  reco_nuvertx    = 0
 *  reco_nuverty    = 0
 *  reco_nuvertz    = 0
