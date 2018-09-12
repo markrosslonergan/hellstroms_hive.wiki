@@ -1,3 +1,4 @@
+# Current variables
 *  run_number   (int) 
 *  subrun_number   (int)
 *  event_number    (int)
@@ -123,3 +124,6 @@
 *  shower_matched_to_ncdeltarad_proton = NULL
 *  true_shower_energy = NULL
 *  true_shower_detprofile_energy = NULL
+
+# Suggestions/What people want/need!
+Please put down any info you would like to be contained here!
