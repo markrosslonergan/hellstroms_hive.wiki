@@ -34,31 +34,40 @@
     * Straight distance from track start to end point (cm)
 *  reco_track_energy (double[reco_asso_tracks])
 *  reco_track_energy_new_legacy (double[reco_asso_tracks])
-*  reco_track_energy_is_flipped (int[reco_asso_tracks])
-*  reco_track_energy_is_startx (double[reco_asso_tracks])
-*  reco_track_energy_is_startz (double[reco_asso_tracks])
-*  reco_track_energy_is_starty (double[reco_asso_tracks])
-*  reco_track_energy_is_endx (double[reco_asso_tracks])
-*  reco_track_energy_is_endz (double[reco_asso_tracks])
-*  reco_track_energy_is_endy (double[reco_asso_tracks])
-*  reco_track_energy_is_dirx (double[reco_asso_tracks])
-*  reco_track_energy_is_dirz (double[reco_asso_tracks])
-*  reco_track_energy_is_diry (double[reco_asso_tracks])
-*  reco_track_energy_is_vertdirx (double[reco_asso_tracks])
-*  reco_track_energy_is_vertdirz (double[reco_asso_tracks])
-*  reco_track_energy_is_vertdiry (double[reco_asso_tracks])
+*  reco_track_is_flipped (int[reco_asso_tracks])
+*  reco_track_startx (double[reco_asso_tracks])
+*  reco_track_startz (double[reco_asso_tracks])
+*  reco_track_starty (double[reco_asso_tracks])
+*  reco_track_endx (double[reco_asso_tracks])
+*  reco_track_endz (double[reco_asso_tracks])
+*  reco_track_endy (double[reco_asso_tracks])
+*  reco_track_dirx (double[reco_asso_tracks])
+*  reco_track_dirz (double[reco_asso_tracks])
+*  reco_track_diry (double[reco_asso_tracks])
+*  reco_track_vertdirx (double[reco_asso_tracks])
+*  reco_track_vertdirz (double[reco_asso_tracks])
+*  reco_track_vertdiry (double[reco_asso_tracks])
 *  reco_track_thetaxy (double[reco_asso_tracks])
 *  reco_track_thetaxz (double[reco_asso_tracks])
 *  reco_track_thetayz (double[reco_asso_tracks])
 *  reco_track_calo_dEdx (vector<vector<double>>*)
+    * for each reco associated track (outer vector) , a vector of dE/dx at each 3D spacepoint [Mev/cm]
 *  reco_track_calo_dEdxnew (vector<vector<double>>*)
+    * Same as above but with newer calo 
 *  reco_track_calo_resrange (vector<vector<double>>*)
+    * for each reco associated track (outer vector) , a vector of residual range at 3D spacepoint [cm]
 *  reco_track_X    (vector<vector<double>>*)
+    * for each reco associated track (outer vector) , a vector of 3D spacepoint locations in X direction [cm]
 *  reco_track_Y    (vector<vector<double>>*)
+    * for each reco associated track (outer vector) , a vector of 3D spacepoint locations in Y direction [cm]
 *  reco_track_Z    (vector<vector<double>>*)
+    * for each reco associated track (outer vector) , a vector of 3D spacepoint locations in Z direction [cm]
 *  reco_track_energy_new (vector<vector<double>>*)
+    * for each reco associated track (outer vector) , a vector of energy from collected charge at each 3D spacepoint, via calorimetry product [MeV]
 *  reco_track_energy_from_dEdx (vector<vector<double>>*)
+    * for each reco associated track (outer vector) , a vector of energy from summing dEdx at each 3D spacepoint [MeV]
 *  all_reco_tracks_dist_from_vertex (vector<double>*)
+   * for each reconstructed track (not just associated) the distance from start point to current reconstructed vertex [cm]
 *  all_reco_showers_dist_from_vertex  (vector<double>*)
 *  all_reco_tracks_bp_dist_from_vertex  (vector<double>*)
 *  all_reco_showers_bp_dist_from_vertex  (vector<double>*)
