@@ -23,7 +23,7 @@
 *  reco_nu_vtx_dist_to_closest_tpc_wall (double)
     * Distance from reconstructed neutrino vertex to closest TPC wall [cm]
 *  reco_nu_vtx_fid_contained (int)
-    * Is the neutrino vertex contained in fiducial volume (**by what definition of fiducial?**)
+    * Is the neutrino vertex contained in fiducial volume (10cm each side) (**Note this is not necessarily what we use in analysis**)
 *  reco_asso_tracks (int)
     * Number of reconstructed tracks that are associated to this vertex
 *  reco_asso_showers (int)
