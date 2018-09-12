@@ -21,10 +21,14 @@
     * Reconstructed neutrino vertex position in Z [cm]
 *  reco_nu_vtx_dist_to_closest_tpc_wall (double)
     * Distance from reconstructed neutrino vertex to closest TPC wall [cm]
-*  reco_nu_vtx_fid_contained = 0
-*  reco_asso_tracks = 0
-*  reco_asso_showers = 0
-*  longest_asso_track_index = 0
+*  reco_nu_vtx_fid_contained (int)
+    * Is the neutrino vertex contained in fiducial volume (**by what definition of fiducial?**)
+*  reco_asso_tracks (int)
+    * Number of reconstructed tracks that are associated to this vertex
+*  reco_asso_showers (int)
+    * Number of reconstructed showers that are associated to this vertex
+*  longest_asso_track_index (int)
+    * The index of the longest associated track associated with this vertex
 *  reco_track_calo_dEdx = NULL
 *  reco_track_calo_dEdxnew = NULL
 *  reco_track_calo_resrange = NULL
