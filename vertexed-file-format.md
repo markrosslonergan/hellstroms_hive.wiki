@@ -91,9 +91,11 @@
 *  reco_true_nuvert_distz = 0
 *  true_nu_vtx_tpc_contained = 0
 *  true_nu_vtx_fid_contained = 0
-*  true_track_matching_ratio = NULL
+*  true_track_matching_ratio (double)
+    * The ratio of charge of the most contributing mcobject and the total charge associated with the reco object
 *  true_track_index = NULL
-*  true_track_matched_to = NULL
+*  true_track_matched_to (int)
+    * Tells you the type of true object the reco shower was matched to( 0 mctrack, 1 mcparticle or 2 mcshower)
 *  true_track_pdg  = NULL
 *  true_track_parent_pdg = NULL
 *  true_track_ancestor_pdg = NULL
