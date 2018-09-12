@@ -1,4 +1,4 @@
-*  run_number      = 0
+*  run_number   (int) 
 *  subrun_number   = 0
 *  event_number    = 0
 *  tracknumber     = 0
