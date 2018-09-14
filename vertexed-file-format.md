@@ -104,102 +104,115 @@ Note about event structure:
 
 ------covered thru here--------
 *  closest_asso_shower_dist_to_flashzcenter (double)
-   *
 *  most_energetic_shower_index = 0
-   *
-*  second_most_energetic_shower_index = 0
-   *
-*  shortest_asso_shower_to_vert_dist = 0
-   *
-*  summed_associated_helper_shower_energy = 0
-   *
-*  nu_pdg          = 0
-   *
-*  nu_energy       = 0
-   *
-*  lep_pdg         = 0
-   *
-*  lep_energy      = 0
-   *
+*  second_most_energetic_shower_index = -1
+*  reco_shower_startx = 254.325
+*  reco_shower_starty = -16.3505
+*  reco_shower_startz = 423.4
+*  reco_shower_endx = 256.107
+*  reco_shower_endy = -17.9036
+*  reco_shower_endz = 423.54
+*  reco_shower_dist = 3.2254
+*  reco_shower_distx = 1.08339
+*  reco_shower_disty = -1.81199
+*  reco_shower_distz = -2.43848
+*  reco_shower_thetayx = -0.716904
+*  reco_shower_thetaxz = 1.49263
+*  reco_shower_thetayz = -1.48118
+*  reco_shower_opening_angle = 0.593018
+*  reco_shower_length = 2.36786
+*  reco_shower_dirx = 0.752533
+*  reco_shower_diry = -0.655912
+*  reco_shower_dirz = 0.0589391
+*  reco_shower_helper_energy = 0.0194955
+*  reco_shower_helpernew_energy = 0.0188132
+*  reco_shower_bp_dist_to_tpc = 2.69104
+*  reco_shower_dedx_plane0 = 4.63324
+*  reco_shower_dedx_plane1 = 1.11356
+*  reco_shower_dedx_plane2 = -1
+*  reco_shower_dedxnew_plane0 = 4.47107
+*  reco_shower_dedxnew_plane1 = 1.09685
+*  reco_shower_dedxnew_plane2 = -1
+*  reco_shower_dist_to_closest_flashzcenter = 59.1395
+*  shortest_asso_shower_to_vert_dist = 3.2254
+*  summed_associated_helper_shower_energy = 0.0194955
+*  nu_pdg          = 12
+*  nu_energy       = 1.3956
+*  lep_pdg         = 11
+*  lep_energy      = 1.18361
 *  ccnc            = 0
-   *
-*  mode            = 0
-   *
-*  interaction_type = 0
-   *
+*  mode            = 10
+*  interaction_type = 1000
 *  exiting_photon_number = 0
-   *
-*  exiting_proton_number = 0
+*  exiting_proton_number = 2
 *  exiting_neutron_number = 0
-*  exiting_electron_number = 0
+*  exiting_electron_number = 1
 *  exiting_antielectron_number = 0
 *  exiting_muon_number = 0
 *  exiting_antimuon_number = 0
 *  exiting_piplus_number = 0
 *  exiting_piminus_number = 0
 *  exiting_pi0_number = 0
-*  total_exiting_particles = 0
-*  exiting_particle_vector = NULL
+*  total_exiting_particles = 3
+*  exiting_particle_vector = (vector<int>*)0x2aa1620
 *  is_single_photon = 0
 *  is_delta_rad    = 0
 *  delta_true_pdg  = 0
-*  delta_true_energy = 0
-*  delta_photon_energy = 0
-*  delta_proton_energy = 0
+*  delta_true_energy = -1
+*  delta_photon_energy = -1
+*  delta_proton_energy = -1
 *  delta_mcshower_true_pdg = 0
-*  delta_mcshower_true_energy = 0
-*  delta_mcshower_detprofile_energy = 0
+*  delta_mcshower_true_energy = -1
+*  delta_mcshower_detprofile_energy = -1
 *  delta_mctrack_true_pdg = 0
-*  delta_mctrack_true_energy = 0
-*  delta_mctrack_true_length = 0
+*  delta_mctrack_true_energy = -1
+*  delta_mctrack_true_length = -1
 *  pi0_class_number = 0
-*  mctracknumber   = 0
-*  mcshowernumber  = 0
-*  true_nuvertx    = 0
-*  true_nuverty    = 0
-*  true_nuvertz    = 0
-*  true_nu_E       = 0
-*  reco_true_nuvert_dist = 0
-*  reco_true_nuvert_distx = 0
-*  reco_true_nuvert_disty = 0
-*  reco_true_nuvert_distz = 0
+*  mctracknumber   = 107
+*  mcshowernumber  = 194
+*  true_nuvertx    = 23.3304
+*  true_nuverty    = -141.013
+*  true_nuvertz    = 398.056
+*  true_nu_E       = 1.3956
+*  reco_true_nuvert_dist = 263.869
+*  reco_true_nuvert_distx = 229.911
+*  reco_true_nuvert_disty = 126.475
+*  reco_true_nuvert_distz = 27.7822
 *  true_nu_vtx_tpc_contained = 0
 *  true_nu_vtx_fid_contained = 0
-*  true_track_matching_ratio (double)
-    * The ratio of charge of the most contributing mcobject and the total charge associated with the reco object
-*  true_track_index = NULL
-*  true_track_matched_to (int)
-    * Tells you the type of true object the reco shower was matched to(  1 mcshower, 2 mctrack, 3 mcparticle)
-*  true_track_pdg  = NULL
-*  true_track_parent_pdg = NULL
-*  true_track_ancestor_pdg = NULL
-*  true_track_origin = NULL
-*  true_track_startx = NULL
-*  true_track_starty = NULL
-*  true_track_startz = NULL
-*  true_track_endx = NULL
-*  true_track_endy = NULL
-*  true_track_endz = NULL
-*  track_matched_to_ncdeltarad_photon = NULL
-*  track_matched_to_ncdeltarad_proton = NULL
-*  true_track_energy = NULL
-*  true_shower_matching_ratio = NULL
-*  true_shower_index = NULL
-*  true_shower_matched_to = NULL
-*  true_shower_pdg = NULL
-*  true_shower_parent_pdg = NULL
-*  true_shower_ancestor_pdg = NULL
-*  true_shower_origin = NULL
-*  true_shower_startx = NULL
-*  true_shower_starty = NULL
-*  true_shower_startz = NULL
-*  true_shower_endx = NULL
-*  true_shower_endy = NULL
-*  true_shower_endz = NULL
-*  shower_matched_to_ncdeltarad_photon = NULL
-*  shower_matched_to_ncdeltarad_proton = NULL
-*  true_shower_energy = NULL
-*  true_shower_detprofile_energy = NULL
+*  true_track_matching_ratio = (vector<double>*)0x2aa83f0
+*  true_track_index = (vector<int>*)0xc8e5f40
+*  true_track_matched_to = (vector<int>*)0xc8e7bb0
+*  true_track_pdg  = (vector<int>*)0xc8e80f0
+*  true_track_parent_pdg = (vector<int>*)0xc8e85d0
+*  true_track_ancestor_pdg = (vector<int>*)0xca34150
+*  true_track_origin = (vector<int>*)0xca35dc0
+*  true_track_startx = (vector<double>*)0xca36300
+*  true_track_starty = (vector<double>*)0xcb3c090
+*  true_track_startz = (vector<double>*)0xcb9ccf0
+*  true_track_endx = (vector<double>*)0xcb9e610
+*  true_track_endy = (vector<double>*)0xcb9eb40
+*  true_track_endz = (vector<double>*)0xcb9f070
+*  track_matched_to_ncdeltarad_photon = (vector<int>*)0xcb9f5a0
+*  track_matched_to_ncdeltarad_proton = (vector<int>*)0xcd73a60
+*  true_track_energy = (vector<double>*)0xcd756f0
+*  true_shower_matching_ratio = (vector<double>*)0xcd75c30
+*  true_shower_index = (vector<int>*)0xce9a740
+*  true_shower_matched_to = (vector<int>*)0xcef68d0
+*  true_shower_pdg = (vector<int>*)0xcef8300
+*  true_shower_parent_pdg = (vector<int>*)0xcef8830
+*  true_shower_ancestor_pdg = (vector<int>*)0xcef8d70
+*  true_shower_origin = (vector<int>*)0xd067260
+*  true_shower_startx = (vector<double>*)0xd068c90
+*  true_shower_starty = (vector<double>*)0xd0691d0
+*  true_shower_startz = (vector<double>*)0xd069710
+*  true_shower_endx = (vector<double>*)0xd21a7b0
+*  true_shower_endy = (vector<double>*)0xd21bde0
+*  true_shower_endz = (vector<double>*)0xd21d410
+*  shower_matched_to_ncdeltarad_photon = (vector<int>*)0xd21ea40
+*  shower_matched_to_ncdeltarad_proton = (vector<int>*)0xd220490
+*  true_shower_energy = (vector<double>*)0xd42a750
+*  true_shower_detprofile_energy = (vector<double>*)0xd42bd80
 
 # Suggestions/What people want/need!
 Please put down any info you would like to be contained here!
