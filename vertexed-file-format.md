@@ -262,7 +262,7 @@ in a 4x2 cm^2 box surrounding the trunk of the shower on plane0. (More up-to-dat
 *  true_nu_vtx_fid_contained (int)
     * is the true neutrino vertex contained in a 10 cm from TPC boundaries fiducial volume.
 *  true_track_matching_ratio (vector<int>*)
-    * 
+    * a vector of length reco_asso_tracks. Each entry in the array is defined as 
 *  true_track_index = (vector<int>*)0xc8e5f40
 *  true_track_matched_to = (vector<int>*)0xc8e7bb0
 *  true_track_pdg  = (vector<int>*)0xc8e80f0
