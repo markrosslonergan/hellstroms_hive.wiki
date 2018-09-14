@@ -222,13 +222,19 @@ in a 4x2 cm^2 box surrounding the trunk of the shower on plane0. (More up-to-dat
 *  delta_photon_energy (double)
     * if is_delta_rad, delta_photon_energy == energy of radiative photon else == -1
 *  delta_proton_energy (double)
-    * if is_delta_rad, delta_proton_energy == energy of radiative proton else == -1
-*  delta_mcshower_true_pdg = 0
-*  delta_mcshower_true_energy = -1
-*  delta_mcshower_detprofile_energy = -1
-*  delta_mctrack_true_pdg = 0
-*  delta_mctrack_true_energy = -1
-*  delta_mctrack_true_length = -1
+    * if is_delta_rad and radiative nucleon is a proton, delta_proton_energy == energy of radiative proton else == -1
+*  delta_mcshower_true_pdg (int)
+    * if is_delta_rad and exiting photon is successfully matched to an mcshower, pdg of mcshower (should always be 22) else == 0
+*  delta_mcshower_true_energy (double)
+    * if is_delta_rad and exiting photon is successfully matched to an mcshower, sim::MCShower Start().E() else == -1
+*  delta_mcshower_detprofile_energy (double)
+    * if is_delta_rad and exiting photon is successfully matched to an mcshower, sim::MCShower Detprofile().E() else == -1
+*  delta_mctrack_true_pdg (int)
+    * if is_delta_rad and exiting proton is successfully matched to an mctrack, pdg of mctrack (should always be 2212) else == 0
+*  delta_mctrack_true_energy (double)
+    * if is_delta_rad and exiting proton is successfully matched to an mctrack, sim::MCTrack Start().E() else == -1
+*  delta_mctrack_true_length (double)
+    * if is_delta_rad and exiting proton is successfully matched to an mctrack, distance between mctrack start and end
 *  pi0_class_number = 0
 *  mctracknumber   = 107
 *  mcshowernumber  = 194
