@@ -291,8 +291,14 @@ in a 4x2 cm^2 box surrounding the trunk of the shower on plane0. (More up-to-dat
 *  true_track_endz (vector<double>*) [cm]
     * a vector of length reco_asso_tracks. Each entry in the vector is defined as the z-component of the true end of the mcobject.
 *  track_matched_to_ncdeltarad_photon (vector<int>*)
+    * a vector of length reco_asso_tracks. For each entry in the vector: if reco track has been matched to the radiatively produced photon == 1 else == 0
 *  track_matched_to_ncdeltarad_proton (vector<int>*)
-*  true_track_energy (vector<double>*)
+    * a vector of length reco_asso_tracks. For each entry in the vector: if reco track has been matched to the radiatively produced proton == 1 else == 0
+*  true_track_energy (vector<double>*) [MeV]
+    * a vector of length reco_asso_tracks. Each entry in the vector is defined as the true energy of the mcobject the reco track is matched to.
+
+*  Note: true_shower variables are the same as true_track variables but for reco_showers instead of reco_tracks. Vectors are of length reco_asso_showers. true_shower_detprofile_energy is a special case.
+
 *  true_shower_matching_ratio (vector<double>*)
 *  true_shower_index (vector<int>*)
 *  true_shower_matched_to (vector<int>*)
@@ -300,16 +306,17 @@ in a 4x2 cm^2 box surrounding the trunk of the shower on plane0. (More up-to-dat
 *  true_shower_parent_pdg (vector<int>*)
 *  true_shower_ancestor_pdg (vector<int>*)
 *  true_shower_origin (vector<int>*)
-*  true_shower_startx (vector<double>*)
-*  true_shower_starty (vector<double>*)
-*  true_shower_startz (vector<double>*)
-*  true_shower_endx (vector<double>*)
-*  true_shower_endy (vector<double>*)
-*  true_shower_endz (vector<double>*)
+*  true_shower_startx (vector<double>*) [cm]
+*  true_shower_starty (vector<double>*) [cm]
+*  true_shower_startz (vector<double>*) [cm]
+*  true_shower_endx (vector<double>*) [cm]
+*  true_shower_endy (vector<double>*) [cm]
+*  true_shower_endz (vector<double>*) [cm]
 *  shower_matched_to_ncdeltarad_photon (vector<int>*)
 *  shower_matched_to_ncdeltarad_proton (vector<int>*)
-*  true_shower_energy (vector<double>*)
-*  true_shower_detprofile_energy (vector<double>*)
+*  true_shower_energy (vector<double>*) [MeV]
+*  true_shower_detprofile_energy (vector<double>*) [MeV]
+    * a vector of length reco_asso_tracks. For each entry: if mcshower entry == true energy deposited in the TPC (not the same as true_shower_energy which is the true energy of the primary particle), else entry == -10000
 
 # Suggestions/What people want/need!
 Please put down any info you would like to be contained here!
