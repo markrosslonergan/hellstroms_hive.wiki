@@ -104,35 +104,35 @@ Note about event structure:
 *  closest_asso_shower_dist_to_flashzcenter (double) [cm]
     * Shortest Z-axis distance between an in-beam-gate reconstructed flash and a shower associated with this reco-vertex. Calculated by for each shower by finding the shower projection on the Z-axis from the shower start on the Z-axis to (reco_shower_startz) to reco_shower_startz + reco_shower_dirz*reco_shower_length, if the closest flash z-position is within these two points the distance = 0 else the distance is between flash z-position and closest of the two points. The shortest distance of all associated shower, reconstructed flash combinations is the value of closest_asso_shower_dist_to_flashzcenter.
 *  most_energetic_shower_index (int)
-   * The index of the most energetic shower associated with this vertex determined using reco_shower_helper_energy; this is an array index for array variables below
+   * The index of the most energetic shower associated with this vertex determined using reco_shower_helper_energy; this is a vector index for vector variables below
 *  second_most_energetic_shower_index (int)
    * The index of the second most energetic shower associated with this vertex determined using reco_shower_helper_energy; this is an array index for array variables below
 *  reco_shower_startx (vector<double>*) [cm]
-   * a vector of length reco_asso_showers. Each entry in the array is defined as the reconstructed start point x (cm) for a given shower_index
+   * a vector of length reco_asso_showers. Each entry in the vector is defined as the reconstructed start point x (cm) for a given shower_index
 *  reco_shower_starty (vector<double>*) [cm]
-   * a vector of length reco_asso_showers. Each entry in the array is defined as the reconstructed start point y (cm) for a given shower_index
+   * a vector of length reco_asso_showers. Each entry in the vector is defined as the reconstructed start point y (cm) for a given shower_index
 *  reco_shower_startz (vector<double>*) [cm]
-   * a vector of length reco_asso_showers. Each entry in the array is defined as the reconstructed start point z (cm) for a given shower_index
+   * a vector of length reco_asso_showers. Each entry in the vector is defined as the reconstructed start point z (cm) for a given shower_index
 *  reco_shower_endx (vector<double>*) [cm]
-   * a vector of length reco_asso_showers. Each entry in the array is defined as the reco_shower_endx + reco_shower_endx*reco_shower_length for a given shower_index
+   * a vector of length reco_asso_showers. Each entry in the vector is defined as the reco_shower_endx + reco_shower_endx*reco_shower_length for a given shower_index
 *  reco_shower_endy (vector<double>*) [cm]
-   * a vector of length reco_asso_showers. Each entry in the array is defined as the reco_shower_endy + reco_shower_endy*reco_shower_length for a given shower_index
+   * a vector of length reco_asso_showers. Each entry in the vector is defined as the reco_shower_endy + reco_shower_endy*reco_shower_length for a given shower_index
 *  reco_shower_endz (vector<double>*) [cm]
-   * a vector of length reco_asso_showers. Each entry in the array is defined as the reco_shower_endz + reco_shower_endz*reco_shower_length for a given shower_index
+   * a vector of length reco_asso_showers. Each entry in the vector is defined as the reco_shower_endz + reco_shower_endz*reco_shower_length for a given shower_index
 *  reco_shower_dist (vector<double>*) [cm]
-   * a vector of length reco_asso_showers. Each entry in the array is defined as the distance 3-D between reco-vertex and shower start (0 when no tracks are associated with the reco-vertex, i.e. reco_asso_tracks == 0)
+   * a vector of length reco_asso_showers. Each entry in the vector is defined as the distance 3-D between reco-vertex and shower start (0 when no tracks are associated with the reco-vertex, i.e. reco_asso_tracks == 0)
 *  reco_shower_distx (vector<double>*) [cm]
-   * a vector of length reco_asso_showers. Each entry in the array is defined as the x component of reco_shower_dist
+   * a vector of length reco_asso_showers. Each entry in the vector is defined as the x component of reco_shower_dist
 *  reco_shower_disty (vector<double>*) [cm]
-   * a vector of length reco_asso_showers. Each entry in the array is defined as the y component of reco_shower_dist
+   * a vector of length reco_asso_showers. Each entry in the vector is defined as the y component of reco_shower_dist
 *  reco_shower_distz (vector<double>*) [cm]
-   * a vector of length reco_asso_showers. Each entry in the array is defined as the z component of reco_shower_dist
+   * a vector of length reco_asso_showers. Each entry in the vector is defined as the z component of reco_shower_dist
 *  reco_shower_thetayx (vector<double>*)
-    * a vector of length reco_asso_showers. Each entry in the array is defined as the reconstructed angle between the shower and the 2D x-y plane, for a given shower_index
+    * a vector of length reco_asso_showers. Each entry in the vector is defined as the reconstructed angle between the shower and the 2D x-y plane, for a given shower_index
 *  reco_shower_thetaxz (vector<double>*)
-    * a vector of length reco_asso_showers. Each entry in the array is defined as the reconstructed angle between the shower and the 2D x-z plane, for a given shower_index
+    * a vector of length reco_asso_showers. Each entry in the vector is defined as the reconstructed angle between the shower and the 2D x-z plane, for a given shower_index
 *  reco_shower_thetayz (vector<double>*)
-    * a vector of length reco_asso_showers. Each entry in the array is defined as the reconstructed angle between the shower and the 2D y-z plane, for a given shower_index
+    * a vector of length reco_asso_showers. Each entry in the vector is defined as the reconstructed angle between the shower and the 2D y-z plane, for a given shower_index
 *  reco_shower_opening_angle (vector<double>*)
     * recob::Shower OpenAngle()
 *  reco_shower_length (vector<double>*)
@@ -144,31 +144,31 @@ Note about event structure:
 *  reco_shower_dirz (vector<double>*)
     * recob::Shower Direction().Z()
 *  reco_shower_helper_energy (vector<double>*) [GeV]
-    * a vector of length reco_asso_showers. Each entry in the array is defined as the reconstructed energy for a given shower_index. From hits from the plane that has the most hits. (Obsolete.)
+    * a vector of length reco_asso_showers. Each entry in the vector is defined as the reconstructed energy for a given shower_index. From hits from the plane that has the most hits. (Obsolete.)
 *  reco_shower_helpernew_energy (vector<double>*) [GeV]
-    * a vector of length reco_asso_showers. Each entry in the array is defined as the reconstructed energy for a given shower_index. From hits from the plane that has the most hits. (More up-to-date.)
+    * a vector of length reco_asso_showers. Each entry in the vector is defined as the reconstructed energy for a given shower_index. From hits from the plane that has the most hits. (More up-to-date.)
 *  reco_shower_bp_dist_to_tpc (vector<double>*) [cm]
-    * a vector of length reco_asso_showers. Each entry in the array is defined as the distance between the shower start and the point of intersection between the shower backwards-projection and the tpc wall it passes through.
+    * a vector of length reco_asso_showers. Each entry in the vector is defined as the distance between the shower start and the point of intersection between the shower backwards-projection and the tpc wall it passes through.
 *  reco_shower_dedx_plane0 (vector<double>*) [MeV/cm]
-    * a vector of length reco_asso_showers. Each entry in the array is defined as the hit calculated shower dE/dx 
+    * a vector of length reco_asso_showers. Each entry in the vector is defined as the hit calculated shower dE/dx 
 in a 4x2 cm^2 box surrounding the trunk of the shower on plane0. (Obsolete.)
 *  reco_shower_dedx_plane1 (vector<double>*) [MeV/cm]
-    * a vector of length reco_asso_showers. Each entry in the array is defined as the hit calculated shower dE/dx 
+    * a vector of length reco_asso_showers. Each entry in the vector is defined as the hit calculated shower dE/dx 
 in a 4x2 cm^2 box surrounding the trunk of the shower on plane1. (Obsolete.)
 *  reco_shower_dedx_plane2 (vector<double>*) [MeV/cm]
-    * a vector of length reco_asso_showers. Each entry in the array is defined as the hit calculated shower dE/dx 
+    * a vector of length reco_asso_showers. Each entry in the vector is defined as the hit calculated shower dE/dx 
 in a 4x2 cm^2 box surrounding the trunk of the shower on plane2. (Obsolete.)
 *  reco_shower_dedxnew_plane0 (vector<double>*) [MeV/cm]
-    * a vector of length reco_asso_showers. Each entry in the array is defined as the hit calculated shower dE/dx 
+    * a vector of length reco_asso_showers. Each entry in the vector is defined as the hit calculated shower dE/dx 
 in a 4x2 cm^2 box surrounding the trunk of the shower on plane0. (More up-to-date.)
 *  reco_shower_dedxnew_plane1 (vector<double>*) [MeV/cm]
-    * a vector of length reco_asso_showers. Each entry in the array is defined as the hit calculated shower dE/dx 
+    * a vector of length reco_asso_showers. Each entry in the vector is defined as the hit calculated shower dE/dx 
 in a 4x2 cm^2 box surrounding the trunk of the shower on plane0. (More up-to-date.)
 *  reco_shower_dedxnew_plane2 (vector<double>*) [MeV/cm]
-    * a vector of length reco_asso_showers. Each entry in the array is defined as the hit calculated shower dE/dx 
+    * a vector of length reco_asso_showers. Each entry in the vector is defined as the hit calculated shower dE/dx 
 in a 4x2 cm^2 box surrounding the trunk of the shower on plane0. (More up-to-date.)
 *  reco_shower_dist_to_closest_flashzcenter (vector<double>*) [cm]
-    * a vector of length reco_asso_showers. Each entry in the array is calculated using the same  method as closest_asso_shower_dist_to_flashzcenter but for each individual shower. The shortest of these is closest_asso_shower_dist_to_flashzcenter.
+    * a vector of length reco_asso_showers. Each entry in the vector is calculated using the same  method as closest_asso_shower_dist_to_flashzcenter but for each individual shower. The shortest of these is closest_asso_shower_dist_to_flashzcenter.
 *  shortest_asso_shower_to_vert_dist (double) [cm]
     * the shortest of the reco_shower_dist for the showers associated to the reco-vertex
 *  summed_associated_helper_shower_energy (double) [GeV]
@@ -261,40 +261,46 @@ in a 4x2 cm^2 box surrounding the trunk of the shower on plane0. (More up-to-dat
     * is the true neutrino vertex contained in the TPC where side boundaries are defined by <geo::Geometry>()->DetHalfHeight()=116.5cm, <geo::Geometry>()->DetHalfWidth()=128.2cm, <geo::Geometry>()->DetHalfLength()=1037.cm)
 *  true_nu_vtx_fid_contained (int)
     * is the true neutrino vertex contained in a 10 cm from TPC boundaries fiducial volume.
+
+Note: the following true_track variables contain reco - truth matching from reco tracks to mcobjects. Each entry in a true_track vector corresponds to the same entry in the reco_track array (i.e. true_track_pdg of the longest associated track is  true_track_pdg[longest_asso_track_index]). Note that reco tracks can be matched to mctracks, mcshowers or mcparticles, the variables will be filled depending on what information is available. Reco tracks are associated with mc objects by finding the mc object contributing the largest amount of charge to the reco object.
+
 *  true_track_matching_ratio (vector<int>*)
-    * a vector of length reco_asso_tracks. Each entry in the array is defined as 
-*  true_track_index = (vector<int>*)0xc8e5f40
-*  true_track_matched_to = (vector<int>*)0xc8e7bb0
-*  true_track_pdg  = (vector<int>*)0xc8e80f0
-*  true_track_parent_pdg = (vector<int>*)0xc8e85d0
-*  true_track_ancestor_pdg = (vector<int>*)0xca34150
-*  true_track_origin = (vector<int>*)0xca35dc0
-*  true_track_startx = (vector<double>*)0xca36300
-*  true_track_starty = (vector<double>*)0xcb3c090
-*  true_track_startz = (vector<double>*)0xcb9ccf0
-*  true_track_endx = (vector<double>*)0xcb9e610
-*  true_track_endy = (vector<double>*)0xcb9eb40
-*  true_track_endz = (vector<double>*)0xcb9f070
-*  track_matched_to_ncdeltarad_photon = (vector<int>*)0xcb9f5a0
-*  track_matched_to_ncdeltarad_proton = (vector<int>*)0xcd73a60
-*  true_track_energy = (vector<double>*)0xcd756f0
-*  true_shower_matching_ratio = (vector<double>*)0xcd75c30
-*  true_shower_index = (vector<int>*)0xce9a740
-*  true_shower_matched_to = (vector<int>*)0xcef68d0
-*  true_shower_pdg = (vector<int>*)0xcef8300
-*  true_shower_parent_pdg = (vector<int>*)0xcef8830
-*  true_shower_ancestor_pdg = (vector<int>*)0xcef8d70
-*  true_shower_origin = (vector<int>*)0xd067260
-*  true_shower_startx = (vector<double>*)0xd068c90
-*  true_shower_starty = (vector<double>*)0xd0691d0
-*  true_shower_startz = (vector<double>*)0xd069710
-*  true_shower_endx = (vector<double>*)0xd21a7b0
-*  true_shower_endy = (vector<double>*)0xd21bde0
-*  true_shower_endz = (vector<double>*)0xd21d410
-*  shower_matched_to_ncdeltarad_photon = (vector<int>*)0xd21ea40
-*  shower_matched_to_ncdeltarad_proton = (vector<int>*)0xd220490
-*  true_shower_energy = (vector<double>*)0xd42a750
-*  true_shower_detprofile_energy = (vector<double>*)0xd42bd80
+    * a vector of length reco_asso_tracks. Each entry in the vector is defined as the ratio of the largest charge-contributing mc object to the total charge associated with the reco track.
+*  true_track_index (vector<int>*)
+    * a vector of length reco_asso_tracks. Each entry in the vector is defined as the mc index of the mc object the reco track is matched to (essentially useless, ignore. This is NOT the index needed to access the true_track vectors)
+*  true_track_matched_to (vector<int>*)
+    * a vector of length reco_asso_tracks. Each entry in the vector is defined as the mc object the reco track is associated with: 1 == mcshower, 2 == mctrack, 3 == mcparticle.
+*  true_track_pdg (vector<int>*)0xc8e80f0
+    * a vector of length reco_asso_tracks. Each entry in the vector is defined as the true pdg of the mobject the reco track is associated with.
+*  true_track_parent_pdg (vector<int>*)
+*  true_track_ancestor_pdg (vector<int>*)
+*  true_track_origin (vector<int>*)
+*  true_track_startx (vector<double>*)
+*  true_track_starty (vector<double>*)
+*  true_track_startz (vector<double>*)
+*  true_track_endx (vector<double>*)
+*  true_track_endy (vector<double>*)
+*  true_track_endz (vector<double>*)
+*  track_matched_to_ncdeltarad_photon (vector<int>*)
+*  track_matched_to_ncdeltarad_proton (vector<int>*)
+*  true_track_energy (vector<double>*)
+*  true_shower_matching_ratio (vector<double>*)
+*  true_shower_index (vector<int>*)
+*  true_shower_matched_to (vector<int>*)
+*  true_shower_pdg (vector<int>*)
+*  true_shower_parent_pdg (vector<int>*)
+*  true_shower_ancestor_pdg (vector<int>*)
+*  true_shower_origin (vector<int>*)
+*  true_shower_startx (vector<double>*)
+*  true_shower_starty (vector<double>*)
+*  true_shower_startz (vector<double>*)
+*  true_shower_endx (vector<double>*)
+*  true_shower_endy (vector<double>*)
+*  true_shower_endz (vector<double>*)
+*  shower_matched_to_ncdeltarad_photon (vector<int>*)
+*  shower_matched_to_ncdeltarad_proton (vector<int>*)
+*  true_shower_energy (vector<double>*)
+*  true_shower_detprofile_energy (vector<double>*)
 
 # Suggestions/What people want/need!
 Please put down any info you would like to be contained here!
