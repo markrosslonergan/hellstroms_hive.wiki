@@ -262,25 +262,34 @@ in a 4x2 cm^2 box surrounding the trunk of the shower on plane0. (More up-to-dat
 *  true_nu_vtx_fid_contained (int)
     * is the true neutrino vertex contained in a 10 cm from TPC boundaries fiducial volume.
 
-Note: the following true_track variables contain reco - truth matching from reco tracks to mcobjects. Each entry in a true_track vector corresponds to the same entry in the reco_track array (i.e. true_track_pdg of the longest associated track is  true_track_pdg[longest_asso_track_index]). Note that reco tracks can be matched to mctracks, mcshowers or mcparticles, the variables will be filled depending on what information is available. Reco tracks are associated with mc objects by finding the mc object contributing the largest amount of charge to the reco object.
+Note: the following true_track variables contain reco - truth matching from reco tracks to mcobjects. Each entry in a true_track vector corresponds to the same entry in the reco_track array (i.e. true_track_pdg of the longest associated track is  true_track_pdg[longest_asso_track_index]). Reco tracks are associated with mc objects by finding the mc object contributing the largest amount of charge to the reco object. Note that reco tracks can be matched to mctracks, mcshowers or mcparticles, the variables will be filled depending on what information is available. true_track variables will be filled using the information available from the matched mcobject. For mcparticles: only true_track_matching_ratio, true_track_index, true_track_matched_to and true_track_pdg are filled. If not match is found, all values are set to default.
 
 *  true_track_matching_ratio (vector<int>*)
     * a vector of length reco_asso_tracks. Each entry in the vector is defined as the ratio of the largest charge-contributing mc object to the total charge associated with the reco track.
 *  true_track_index (vector<int>*)
     * a vector of length reco_asso_tracks. Each entry in the vector is defined as the mc index of the mc object the reco track is matched to (essentially useless, ignore. This is NOT the index needed to access the true_track vectors)
 *  true_track_matched_to (vector<int>*)
-    * a vector of length reco_asso_tracks. Each entry in the vector is defined as the mc object the reco track is associated with: 1 == mcshower, 2 == mctrack, 3 == mcparticle.
-*  true_track_pdg (vector<int>*)0xc8e80f0
-    * a vector of length reco_asso_tracks. Each entry in the vector is defined as the true pdg of the mobject the reco track is associated with.
+    * a vector of length reco_asso_tracks. Each entry in the vector is defined as the mc object the reco track is associated with: 0 == no match, 1 == mcshower, 2 == mctrack, 3 == mcparticle.
+*  true_track_pdg (vector<int>*)
+    * a vector of length reco_asso_tracks. Each entry in the vector is defined as the true pdg of the mcobject the reco track is associated with.
 *  true_track_parent_pdg (vector<int>*)
+    * a vector of length reco_asso_tracks. Each entry in the vector is defined as the true pdg of the parent of the mcobject the reco track is associated with.
 *  true_track_ancestor_pdg (vector<int>*)
+    * a vector of length reco_asso_tracks. Each entry in the vector is defined as the true pdg of the ancestor of the mcobject the reco track is associated with.
 *  true_track_origin (vector<int>*)
-*  true_track_startx (vector<double>*)
-*  true_track_starty (vector<double>*)
-*  true_track_startz (vector<double>*)
-*  true_track_endx (vector<double>*)
-*  true_track_endy (vector<double>*)
-*  true_track_endz (vector<double>*)
+    * a vector of length reco_asso_tracks. Each entry in the vector is defined as the ``origin'' of the mcobject, 1 for BNB 2 for cosmic
+*  true_track_startx (vector<double>*) [cm]
+    * a vector of length reco_asso_tracks. Each entry in the vector is defined as the x-component of the true start of the mcobject.
+*  true_track_starty (vector<double>*) [cm]
+    * a vector of length reco_asso_tracks. Each entry in the vector is defined as the y-component of the true start of the mcobject.
+*  true_track_startz (vector<double>*) [cm]
+    * a vector of length reco_asso_tracks. Each entry in the vector is defined as the z-component of the true start of the mcobject.
+*  true_track_endx (vector<double>*) [cm]
+    * a vector of length reco_asso_tracks. Each entry in the vector is defined as the x-component of the true end of the mcobject.
+*  true_track_endy (vector<double>*) [cm]
+    * a vector of length reco_asso_tracks. Each entry in the vector is defined as the y-component of the true end of the mcobject.
+*  true_track_endz (vector<double>*) [cm]
+    * a vector of length reco_asso_tracks. Each entry in the vector is defined as the z-component of the true end of the mcobject.
 *  track_matched_to_ncdeltarad_photon (vector<int>*)
 *  track_matched_to_ncdeltarad_proton (vector<int>*)
 *  true_track_energy (vector<double>*)
