@@ -217,36 +217,48 @@ in a 4x2 cm^2 box surrounding the trunk of the shower on plane0. (More up-to-dat
     * if true interaction was NC, and exiting particles are only one photon and any number of protons and neutrons == 1 else == 0
 *  delta_true_pdg (int)
     * if is_delta_rad, delta_true_pdg == pdg of delta baryon else == 0
-*  delta_true_energy (double)
+*  delta_true_energy (double) [GeV]
     * if is_delta_rad, delta_true_energy == energy of delta baryon else == -1
-*  delta_photon_energy (double)
+*  delta_photon_energy (double) [GeV]
     * if is_delta_rad, delta_photon_energy == energy of radiative photon else == -1
-*  delta_proton_energy (double)
+*  delta_proton_energy (double) [GeV]
     * if is_delta_rad and radiative nucleon is a proton, delta_proton_energy == energy of radiative proton else == -1
 *  delta_mcshower_true_pdg (int)
     * if is_delta_rad and exiting photon is successfully matched to an mcshower, pdg of mcshower (should always be 22) else == 0
-*  delta_mcshower_true_energy (double)
+*  delta_mcshower_true_energy (double) [MeV]
     * if is_delta_rad and exiting photon is successfully matched to an mcshower, sim::MCShower Start().E() else == -1
-*  delta_mcshower_detprofile_energy (double)
+*  delta_mcshower_detprofile_energy (double) [MeV]
     * if is_delta_rad and exiting photon is successfully matched to an mcshower, sim::MCShower Detprofile().E() else == -1
 *  delta_mctrack_true_pdg (int)
     * if is_delta_rad and exiting proton is successfully matched to an mctrack, pdg of mctrack (should always be 2212) else == 0
-*  delta_mctrack_true_energy (double)
+*  delta_mctrack_true_energy (double) [MeV]
     * if is_delta_rad and exiting proton is successfully matched to an mctrack, sim::MCTrack Start().E() else == -1
-*  delta_mctrack_true_length (double)
+*  delta_mctrack_true_length (double) [cm]
     * if is_delta_rad and exiting proton is successfully matched to an mctrack, distance between mctrack start and end
-*  pi0_class_number = 0
-*  mctracknumber   = 107
-*  mcshowernumber  = 194
-*  true_nuvertx    = 23.3304
-*  true_nuverty    = -141.013
-*  true_nuvertz    = 398.056
-*  true_nu_E       = 1.3956
-*  reco_true_nuvert_dist = 263.869
-*  reco_true_nuvert_distx = 229.911
-*  reco_true_nuvert_disty = 126.475
-*  reco_true_nuvert_distz = 27.7822
-*  true_nu_vtx_tpc_contained = 0
+*  pi0_class_number (int)
+    * ?
+*  mctracknumber (int)
+    * total number of mctracks in the event
+*  mcshowernumber (int)
+    * total number of mcshowers in the event
+*  true_nuvertx (double) [cm]
+    * True neutrino interaction vertex position x
+*  true_nuverty (double) [cm]
+    * True neutrino interaction vertex position y
+*  true_nuvertz (double) [cm]
+    * True neutrino interaction vertex position z
+*  true_nu_E (double) [GeV]
+    * True neutrino energy (same as nu_energy)
+*  reco_true_nuvert_dist (double) [cm]
+    * 3-D distance between true neutrino interaction vertex and reco-vertex
+*  reco_true_nuvert_distx (double) [cm]
+    * x component of reco_true_nuvert_dist
+*  reco_true_nuvert_disty (double) [cm]
+    * y component of reco_true_nuvert_dist
+*  reco_true_nuvert_distz (double) [cm]
+    * z component of reco_true_nuvert_dist
+*  true_nu_vtx_tpc_contained (int)
+
 *  true_nu_vtx_fid_contained = 0
 *  true_track_matching_ratio = (vector<double>*)0x2aa83f0
 *  true_track_index = (vector<int>*)0xc8e5f40
