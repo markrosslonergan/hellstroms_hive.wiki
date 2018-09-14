@@ -103,45 +103,52 @@ Note about event structure:
 
 
 ------covered thru here--------
-*  closest_asso_shower_dist_to_flashzcenter (double)
+*  closest_asso_shower_dist_to_flashzcenter (double) [cm]
    * Shortest Z-axis distance between an in-beam-gate reconstructed flash and a shower associated with this reco-vertex. Calculated by for each shower by finding the shower projection on the Z-axis from the shower start on the Z-axis to (reco_shower_startz) to reco_shower_startz + reco_shower_dirz*reco_shower_length, if the closest flash z-position is within these two points the distance = 0 else the distance is between flash z-position and closest of the two points. The shortest distance of all associated shower, reconstructed flash combinations is the value of closest_asso_shower_dist_to_flashzcenter.
 *  most_energetic_shower_index (int)
- * The index of the most energetic shower associated with this vertex determined using reco_shower_helper_energy; this is an array index for array variables below
+   * The index of the most energetic shower associated with this vertex determined using reco_shower_helper_energy; this is an array index for array variables below
 *  second_most_energetic_shower_index (int)
- * The index of the second most energetic shower associated with this vertex determined using reco_shower_helper_energy; this is an array index for array variables below
-*  reco_shower_startx (double)
- * reco_track_startx is an array of length reco_asso_showers. Each entry in the array is defined as the reconstructed start point x (cm) for a given shower_index
-*  reco_shower_starty (double)
- * reco_track_starty is an array of length reco_asso_showers. Each entry in the array is defined as the reconstructed start point y (cm) for a given shower_index
-*  reco_shower_startz (double)
- * reco_track_startz is an array of length reco_asso_showers. Each entry in the array is defined as the reconstructed start point z (cm) for a given shower_index
-*  reco_shower_endx = 256.107
-*  reco_shower_endy = -17.9036
-*  reco_shower_endz = 423.54
-*  reco_shower_dist = 3.2254
-*  reco_shower_distx = 1.08339
-*  reco_shower_disty = -1.81199
-*  reco_shower_distz = -2.43848
-*  reco_shower_thetayx = -0.716904
-*  reco_shower_thetaxz = 1.49263
-*  reco_shower_thetayz = -1.48118
-*  reco_shower_opening_angle = 0.593018
-*  reco_shower_length = 2.36786
-*  reco_shower_dirx = 0.752533
-*  reco_shower_diry = -0.655912
-*  reco_shower_dirz = 0.0589391
-*  reco_shower_helper_energy = 0.0194955
-*  reco_shower_helpernew_energy = 0.0188132
-*  reco_shower_bp_dist_to_tpc = 2.69104
-*  reco_shower_dedx_plane0 = 4.63324
-*  reco_shower_dedx_plane1 = 1.11356
-*  reco_shower_dedx_plane2 = -1
-*  reco_shower_dedxnew_plane0 = 4.47107
-*  reco_shower_dedxnew_plane1 = 1.09685
-*  reco_shower_dedxnew_plane2 = -1
-*  reco_shower_dist_to_closest_flashzcenter = 59.1395
-*  shortest_asso_shower_to_vert_dist = 3.2254
-*  summed_associated_helper_shower_energy = 0.0194955
+   * The index of the second most energetic shower associated with this vertex determined using reco_shower_helper_energy; this is an array index for array variables below
+*  reco_shower_startx (vector<double>*) [cm]
+   * an array of length reco_asso_showers. Each entry in the array is defined as the reconstructed start point x (cm) for a given shower_index
+*  reco_shower_starty (vector<double>*) [cm]
+   * an array of length reco_asso_showers. Each entry in the array is defined as the reconstructed start point y (cm) for a given shower_index
+*  reco_shower_startz (vector<double>*) [cm]
+   * an array of length reco_asso_showers. Each entry in the array is defined as the reconstructed start point z (cm) for a given shower_index
+*  reco_shower_endx (vector<double>*) [cm]
+   * an array of length reco_asso_showers. Each entry in the array is defined as the reco_shower_endx + reco_shower_endx*reco_shower_length for a given shower_index
+*  reco_shower_endy (vector<double>*) [cm]
+   * an array of length reco_asso_showers. Each entry in the array is defined as the reco_shower_endy + reco_shower_endy*reco_shower_length for a given shower_index
+*  reco_shower_endz (vector<double>*) [cm]
+   * an array of length reco_asso_showers. Each entry in the array is defined as the reco_shower_endz + reco_shower_endz*reco_shower_length for a given shower_index
+*  reco_shower_dist (vector<double>*) [cm]
+   * an array of length reco_asso_showers. Each entry in the array is defined as the distance 3-D between reco-vertex and shower start (0 when no tracks are associated with the reco-vertex, i.e. reco_asso_tracks == 0)
+*  reco_shower_distx (vector<double>*) [cm]
+   * an array of length reco_asso_showers. Each entry in the array is defined as the x component of reco_shower_dist
+*  reco_shower_disty (vector<double>*) [cm]
+   * an array of length reco_asso_showers. Each entry in the array is defined as the y component of reco_shower_dist
+*  reco_shower_distz (vector<double>*) [cm]
+   * an array of length reco_asso_showers. Each entry in the array is defined as the z component of reco_shower_dist
+*  reco_shower_thetayx (vector<double>*)
+*  reco_shower_thetaxz (vector<double>*)
+*  reco_shower_thetayz (vector<double>*)
+*  reco_shower_opening_angle (vector<double>*)
+*  reco_shower_length (vector<double>*)
+*  reco_shower_dirx (vector<double>*)
+*  reco_shower_diry (vector<double>*)
+*  reco_shower_dirz (vector<double>*)
+*  reco_shower_helper_energy (vector<double>*)
+*  reco_shower_helpernew_energy (vector<double>*)
+*  reco_shower_bp_dist_to_tpc (vector<double>*)
+*  reco_shower_dedx_plane0 (vector<double>*)
+*  reco_shower_dedx_plane1 (vector<double>*)
+*  reco_shower_dedx_plane2 (vector<double>*)
+*  reco_shower_dedxnew_plane0 (vector<double>*)
+*  reco_shower_dedxnew_plane1 (vector<double>*)
+*  reco_shower_dedxnew_plane2 (vector<double>*)
+*  reco_shower_dist_to_closest_flashzcenter (vector<double>*)
+*  shortest_asso_shower_to_vert_dist (double)
+*  summed_associated_helper_shower_energy (double)
 *  nu_pdg          = 12
 *  nu_energy       = 1.3956
 *  lep_pdg         = 11
