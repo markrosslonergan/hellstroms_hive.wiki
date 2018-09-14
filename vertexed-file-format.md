@@ -184,26 +184,45 @@ in a 4x2 cm^2 box surrounding the trunk of the shower on plane0. (More up-to-dat
 *  ccnc (int)
     * true CC or NC interaction, CC == 0, NC == 1
 *  mode
-    * true interaction mode of neutrino interaction
-*  interaction_type = 1000
-*  exiting_photon_number = 0
-*  exiting_proton_number = 2
-*  exiting_neutron_number = 0
-*  exiting_electron_number = 1
-*  exiting_antielectron_number = 0
-*  exiting_muon_number = 0
-*  exiting_antimuon_number = 0
-*  exiting_piplus_number = 0
-*  exiting_piminus_number = 0
-*  exiting_pi0_number = 0
-*  total_exiting_particles = 3
-*  exiting_particle_vector = (vector<int>*)0x2aa1620
-*  is_single_photon = 0
-*  is_delta_rad    = 0
-*  delta_true_pdg  = 0
-*  delta_true_energy = -1
-*  delta_photon_energy = -1
-*  delta_proton_energy = -1
+    * simb::MCNeutrino Mode()
+*  interaction_type (int)
+    * simb::MCNeutrino InteractionType()
+*  exiting_photon_number (int)
+    * number of photons exiting argon nucleus
+*  exiting_proton_number (int)
+    * number of protons exiting argon nucleus
+*  exiting_neutron_number (int)
+    * number of neutrons exiting argon nucleus
+*  exiting_electron_number (int)
+    * number of electrons exiting argon nucleus
+*  exiting_antielectron_number (int)
+    * number of antielectrons exiting argon nucleus
+*  exiting_muon_number (int)
+    * number of muons exiting argon nucleus
+*  exiting_antimuon_number (int)
+    * number of antimuons exiting argon nucleus
+*  exiting_piplus_number (int)
+    * number of pipluses exiting argon nucleus
+*  exiting_piminus_number (int)
+    * number of piminuses exiting argon nucleus
+*  exiting_pi0_number (int)
+    * number of pi0s exiting argon nucleus
+*  total_exiting_particles (int)
+    * sum of particles exiting argon nucleus
+*  exiting_particle_vector (vector<int>*)0x2aa1620
+    * pdg of each particle that exits the nucleus, size == total_exiting_particles
+*  is_single_photon (int)
+    * if(exiting_photon_number == 1) is_single_photon == 1 else == 0
+*  is_delta_rad (int)
+    * if true interaction was NC, and exiting particles are only one photon and any number of protons and neutrons == 1 else == 0
+*  delta_true_pdg (int)
+    * if is_delta_rad, delta_true_pdg == pdg of delta baryon else == 0
+*  delta_true_energy (double)
+    * if is_delta_rad, delta_true_energy == energy of delta baryon else == -1
+*  delta_photon_energy (double)
+    * if is_delta_rad, delta_photon_energy == energy of radiative photon else == -1
+*  delta_proton_energy (double)
+    * if is_delta_rad, delta_proton_energy == energy of radiative proton else == -1
 *  delta_mcshower_true_pdg = 0
 *  delta_mcshower_true_energy = -1
 *  delta_mcshower_detprofile_energy = -1
