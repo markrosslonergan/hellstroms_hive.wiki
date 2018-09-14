@@ -1,7 +1,7 @@
 # Current variables
-Remember that vertex_tree has one entry per _vertex_ and not per _event_ . Thus there can be multiple vertices per event (i.e have same run_number, subrun_number and event_number)
+Remember that vertex_tree has one entry per _vertex_ and not per _event_ . Thus there can be multiple vertices per event (i.e have same run_number, subrun_number and event_number). These vertices are all candidate nu vertices.
 
-It uses pandoraNu output (after pandoraCosmics), specifically pandoraNu tagged tracks and showers (which have already been associated with a pandora neutrino interaction). 
+The FillVertexTree uses pandoraNu output (after pandoraCosmics), specifically pandoraNu tagged tracks and showers (which have already been associated with a pandora neutrino interaction). 
 
 *  run_number      (int) 
 *  subrun_number   (int)
@@ -18,8 +18,10 @@ It uses pandoraNu output (after pandoraCosmics), specifically pandoraNu tagged t
     *  total number of PE in the beam gate (over all flashes in the beam gate, which should be 1.6us in total for BNB, but start/end boundaries could vary [see https://cdcvs.fnal.gov/redmine/projects/uboonecode/wiki/Ana_checklist] )
 *  totalpe_bbg_sum (double)
     * total number of PE before the beam gate inside the beam window, nominally 0-3.2us or whatever the beam gate offset is [3.2us]. It should be defined according to https://cdcvs.fnal.gov/redmine/projects/uboonecode/wiki/Ana_checklist 
-<------ 4.8ms----||------------------> TPC
-<  - -      -  --||23us----  -   -   > PMT
+Note about event structure: 
+<------ 4.8ms----||------------------> TPC info
+<  - -      -  --||23us----  -   -   > PMT info
+
 *  reco_nuvertx    (double)
     * Reconstructed vertex position in X [cm] ; note: only one vertex per entry in the tree
 *  reco_nuverty    (double)
@@ -27,21 +29,25 @@ It uses pandoraNu output (after pandoraCosmics), specifically pandoraNu tagged t
 *  reco_nuvertz    (double)
     * Reconstructed vertex position in Z [cm] ; note: only one vertex per entry in the tree
 *  reco_nu_vtx_dist_to_closest_tpc_wall (double)
-    * Distance from reconstructed neutrino vertex to closest TPC wall [cm]
+    * Distance from reconstructed vertex to closest TPC wall [cm]
 *  reco_nu_vtx_fid_contained (int)
-    * Is the neutrino vertex contained in fiducial volume (10cm each side) (**Note this is not necessarily what we use in analysis**)
+    * Is the neutrino vertex contained in fiducial volume (10cm inward from each TPC side, where side boundaries are defined by <geo::Geometry>()->DetHalfHeight()=116.5cm, <geo::Geometry>()->DetHalfWidth()=128.2cm, <geo::Geometry>()->DetHalfLength()=1037.cm) (**Note this is not necessarily what we use in analysis**)
 *  reco_asso_tracks (int)
     * Number of reconstructed tracks that are associated to this vertex
 *  reco_asso_showers (int)
     * Number of reconstructed showers that are associated to this vertex
 *  longest_asso_track_index (int)
-    * The index of the longest associated track associated with this vertex
-*  reco_track_displacement (double[reco_asso_tracks])
-    * Straight distance from track start to end point (cm)
-*  reco_track_energy (double[reco_asso_tracks])
-*  reco_track_energy_new_legacy (double[reco_asso_tracks])
-*  reco_track_is_flipped (int[reco_asso_tracks])
+    * The index of the longest associated track associated with this vertex; this is an array index for array variables below
+*  reco_track_displacement[track_index] (double)
+    * reco_track_displacement is an array of length reco_asso_tracks. Each entry in the array is defined as the length of a straight line connecting reconstructed track start point to reconstructed track end point (cm) for a given track_index
+*  reco_track_energy[track_index] (double)
+reco_track_energy is an array of length reco_asso_tracks. Each entry in the array is defined as the reconstructed energy for a given track_index. From hits. (Obsolete.)
+*  reco_track_energy_new_legacy[track_index] (double)
+reco_track_energy is an array of length reco_asso_tracks. Each entry in the array is defined as the reconstructed energy for a given track_index. From hits. (Mark's most recent implementation.)
+*  reco_track_is_flipped[track_index] (int)
+xxxxxx what is this??????
 *  reco_track_startx (double[reco_asso_tracks])
+
 *  reco_track_startz (double[reco_asso_tracks])
 *  reco_track_starty (double[reco_asso_tracks])
 *  reco_track_endx (double[reco_asso_tracks])
