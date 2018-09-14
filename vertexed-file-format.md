@@ -1,28 +1,31 @@
 # Current variables
 Remember that vertex_tree has one entry per _vertex_ and not per _event_ . Thus there can be multiple vertices per event (i.e have same run_number, subrun_number and event_number)
 
+It uses pandoraNu output (after pandoraCosmics), specifically pandoraNu tagged tracks and showers (which have already been associated with a pandora neutrino interaction). 
 
-*  run_number   (int) 
+*  run_number      (int) 
 *  subrun_number   (int)
 *  event_number    (int)
 *  tracknumber     (int) 
-    * total number of reco track objects (in whole event, not just associated)
+    * total number of reco track objects (in whole event, not just associated to any vertex)
 *  showernumber    (int) 
     * same as above but for reco showers
 *  passed_swtrigger (int) 
-    * pass the software trigger 
+    * whether the whole event has passed the software trigger 
 *  totalpe_sum     (double) 
-    * total number of Photo Electrons
+    * total number of Photo Electrons over all flashes during the beam window of the event (23us)
 *  totalpe_ibg_sum (double)
-    *  total number of PE in the beam gate
+    *  total number of PE in the beam gate (over all flashes in the beam gate, which should be 1.6us in total for BNB, but start/end boundaries could vary [see https://cdcvs.fnal.gov/redmine/projects/uboonecode/wiki/Ana_checklist] )
 *  totalpe_bbg_sum (double)
-    * total number of PE outside of the beam gate
+    * total number of PE before the beam gate inside the beam window, nominally 0-3.2us or whatever the beam gate offset is [3.2us]. It should be defined according to https://cdcvs.fnal.gov/redmine/projects/uboonecode/wiki/Ana_checklist 
+<------ 4.8ms----||------------------> TPC
+<  - -      -  --||23us----  -   -   > PMT
 *  reco_nuvertx    (double)
-    * Reconstructed neutrino vertex position in X [cm]
-*  reco_nuverty   (double)
-    * Reconstructed neutrino vertex position in Y [cm]
+    * Reconstructed vertex position in X [cm] ; note: only one vertex per entry in the tree
+*  reco_nuverty    (double)
+    * Reconstructed vertex position in Y [cm] ; note: only one vertex per entry in the tree
 *  reco_nuvertz    (double)
-    * Reconstructed neutrino vertex position in Z [cm]
+    * Reconstructed vertex position in Z [cm] ; note: only one vertex per entry in the tree
 *  reco_nu_vtx_dist_to_closest_tpc_wall (double)
     * Distance from reconstructed neutrino vertex to closest TPC wall [cm]
 *  reco_nu_vtx_fid_contained (int)
