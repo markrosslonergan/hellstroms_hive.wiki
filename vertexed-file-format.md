@@ -31,7 +31,7 @@ Note about event structure:
 *  reco_nu_vtx_dist_to_closest_tpc_wall (double)
     * Distance from reconstructed vertex to closest TPC wall [cm]
 *  reco_nu_vtx_fid_contained (int)
-    * Is the neutrino vertex contained in fiducial volume (10cm inward from each TPC side, where side boundaries are defined by <geo::Geometry>()->DetHalfHeight()=116.5cm, <geo::Geometry>()->DetHalfWidth()=128.2cm, <geo::Geometry>()->DetHalfLength()=1037.cm) (**Note this is not necessarily what we use in analysis**)
+    * Is the reco vertex contained in fiducial volume (10cm inward from each TPC side, where side boundaries are defined by <geo::Geometry>()->DetHalfHeight()=116.5cm, <geo::Geometry>()->DetHalfWidth()=128.2cm, <geo::Geometry>()->DetHalfLength()=1037.cm) (**Note this is not necessarily what we use in analysis**)
 *  reco_asso_tracks (int)
     * Number of reconstructed tracks that are associated to this vertex
 *  reco_asso_showers (int)
@@ -258,9 +258,11 @@ in a 4x2 cm^2 box surrounding the trunk of the shower on plane0. (More up-to-dat
 *  reco_true_nuvert_distz (double) [cm]
     * z component of reco_true_nuvert_dist
 *  true_nu_vtx_tpc_contained (int)
-
-*  true_nu_vtx_fid_contained = 0
-*  true_track_matching_ratio = (vector<double>*)0x2aa83f0
+    * is the true neutrino vertex contained in the TPC where side boundaries are defined by <geo::Geometry>()->DetHalfHeight()=116.5cm, <geo::Geometry>()->DetHalfWidth()=128.2cm, <geo::Geometry>()->DetHalfLength()=1037.cm)
+*  true_nu_vtx_fid_contained (int)
+    * is the true neutrino vertex contained in a 10 cm from TPC boundaries fiducial volume.
+*  true_track_matching_ratio (vector<int>*)
+    * 
 *  true_track_index = (vector<int>*)0xc8e5f40
 *  true_track_matched_to = (vector<int>*)0xc8e7bb0
 *  true_track_pdg  = (vector<int>*)0xc8e80f0
