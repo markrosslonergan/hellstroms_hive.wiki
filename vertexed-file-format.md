@@ -41,61 +41,94 @@ Note about event structure:
 *  reco_track_displacement[track_index] (double)
     * reco_track_displacement is an array of length reco_asso_tracks. Each entry in the array is defined as the length of a straight line connecting reconstructed track start point to reconstructed track end point (cm) for a given track_index
 *  reco_track_energy[track_index] (double)
-reco_track_energy is an array of length reco_asso_tracks. Each entry in the array is defined as the reconstructed energy for a given track_index. From hits. (Obsolete.)
+    * reco_track_energy is an array of length reco_asso_tracks. Each entry in the array is defined as the reconstructed energy for a given track_index. From hits from the plane that has the most hits. (Obsolete.)
 *  reco_track_energy_new_legacy[track_index] (double)
-reco_track_energy is an array of length reco_asso_tracks. Each entry in the array is defined as the reconstructed energy for a given track_index. From hits. (Mark's most recent implementation.)
+    * reco_track_energy_new_legacy is an array of length reco_asso_tracks. Each entry in the array is defined as the reconstructed energy for a given track_index. From hits from the plane that has the most hits. (Mark's most recent implementation.)
 *  reco_track_is_flipped[track_index] (int)
-xxxxxx what is this??????
-*  reco_track_startx (double[reco_asso_tracks])
-
-*  reco_track_startz (double[reco_asso_tracks])
-*  reco_track_starty (double[reco_asso_tracks])
-*  reco_track_endx (double[reco_asso_tracks])
-*  reco_track_endz (double[reco_asso_tracks])
-*  reco_track_endy (double[reco_asso_tracks])
-*  reco_track_dirx (double[reco_asso_tracks])
-*  reco_track_dirz (double[reco_asso_tracks])
-*  reco_track_diry (double[reco_asso_tracks])
-*  reco_track_vertdirx (double[reco_asso_tracks])
-*  reco_track_vertdirz (double[reco_asso_tracks])
-*  reco_track_vertdiry (double[reco_asso_tracks])
-*  reco_track_thetaxy (double[reco_asso_tracks])
-*  reco_track_thetaxz (double[reco_asso_tracks])
-*  reco_track_thetayz (double[reco_asso_tracks])
+    * xxxxxx what is this??????
+*  reco_track_startx[track_index] (double)
+    * reco_track_startx is an array of length reco_asso_tracks. Each entry in the array is defined as the reconstructed start point x (cm) for a given track_index
+*  reco_track_starty[track_index] (double)
+    * reco_track_starty is an array of length reco_asso_tracks. Each entry in the array is defined as the reconstructed start point y (cm) for a given track_index
+*  reco_track_startz[track_index] (double)
+    * reco_track_startz is an array of length reco_asso_tracks. Each entry in the array is defined as the reconstructed start point z (cm) for a given track_index
+*  reco_track_endx[track_index] (double)
+    * reco_track_endx is an array of length reco_asso_tracks. Each entry in the array is defined as the reconstructed end point x (cm) for a given track_index
+*  reco_track_endy[track_index] (double)
+    * reco_track_endy is an array of length reco_asso_tracks. Each entry in the array is defined as the reconstructed end point y (cm) for a given track_index
+*  reco_track_endz[track_index] (double)
+    * reco_track_endz is an array of length reco_asso_tracks. Each entry in the array is defined as the reconstructed end point z (cm) for a given track_index
+*  reco_track_dirx[track_index] (double)
+    * reco_track_dirx is an array of length reco_asso_tracks. Each entry in the array is defined as the x-component of the vector connecting the track reco start point and track reco endpoint (with direction from start to end), normalized by the vector magnitude, for a given track_index. 
+*  reco_track_diry[track_index] (double)
+    * reco_track_diry is an array of length reco_asso_tracks. Each entry in the array is defined as the  y-component of the vector connecting the track reco start point and track reco endpoint (with direction from start to end), for a given track_index
+*  reco_track_dirz[track_index] (double)
+    * reco_track_dirz is an array of length reco_asso_tracks. Each entry in the array is defined as the z-component of the vector connecting the track reco start point and track reco endpoint (with direction from start to end), for a given track_index
+*  reco_track_vertdirx[track_index] (double)
+    * This is recob::track VertexDirection().X()
+*  reco_track_vertdirz[track_index] (double)
+    * This is recob::track VertexDirection().Y()
+*  reco_track_vertdiry[track_index] (double)
+    * This is recob::track VertexDirection().Z()
+*  reco_track_thetayx[track_index] (double)
+    * reco_track_thetayx is an array of length reco_asso_tracks. Each entry in the array is defined as the reconstructed angle between the track and the 2D x-y plane, for a given track_index
+*  reco_track_thetaxz[track_index] (double)
+    * reco_track_thetaxz is an array of length reco_asso_tracks. Each entry in the array is defined as the reconstructed angle between the track and the 2D x-z plane, for a given track_index
+*  reco_track_thetayz[track_index] (double)
+    * reco_track_thetayz is an array of length reco_asso_tracks. Each entry in the array is defined as the reconstructed angle between the track and the 2D y-z plane, for a given track_index
 *  reco_track_calo_dEdx (vector<vector<double>>*)
-    * for each reco associated track (outer vector) , a vector of dE/dx at each 3D spacepoint [Mev/cm]
+    * reco_track_calo_dEdx is a vector of vectors. For each reco associated track (outer vector), we have a vector of dE/dx at each 3D spacepoint along the track [MeV/cm]
 *  reco_track_calo_dEdxnew (vector<vector<double>>*)
     * Same as above but with newer calo 
 *  reco_track_calo_resrange (vector<vector<double>>*)
-    * for each reco associated track (outer vector) , a vector of residual range at 3D spacepoint [cm]
+    * reco_track_calo_resrange is a vector of vectors. For each reco associated track (outer vector), we have a vector of residual range at each 3D spacepoint along the track [cm]. **How is residual range at each 3D spacepoint calculated???? xxxxx**
 *  reco_track_X    (vector<vector<double>>*)
-    * for each reco associated track (outer vector) , a vector of 3D spacepoint locations in X direction [cm]
+    * for each reco associated track (outer vector) , a vector of 3D spacepoint locations in X direction [cm] for all spacepoints belonging to the track
 *  reco_track_Y    (vector<vector<double>>*)
-    * for each reco associated track (outer vector) , a vector of 3D spacepoint locations in Y direction [cm]
+    * for each reco associated track (outer vector) , a vector of 3D spacepoint locations in Y direction [cm] for all spacepoints belonging to the track
 *  reco_track_Z    (vector<vector<double>>*)
-    * for each reco associated track (outer vector) , a vector of 3D spacepoint locations in Z direction [cm]
+    * for each reco associated track (outer vector) , a vector of 3D spacepoint locations in Z direction [cm] for all spacepoints belonging to the track
 *  reco_track_energy_new (vector<vector<double>>*)
-    * for each reco associated track (outer vector) , a vector of energy from collected charge at each 3D spacepoint, via calorimetry product [MeV]
+    * for each reco associated track (outer vector) , a vector of energy from collected charge at each 3D spacepoint, via calorimetry product [MeV] CHECK THIS!! xxxxxx
 *  reco_track_energy_from_dEdx (vector<vector<double>>*)
-    * for each reco associated track (outer vector) , a vector of energy from summing dEdx at each 3D spacepoint [MeV]
+    * for each reco associated track (outer vector) , a vector of energy from summing dEdx at each 3D spacepoint [MeV] CHECK THIS!! xxxxxx
 *  all_reco_tracks_dist_from_vertex (vector<double>*)
-   * for each reconstructed track (not just associated) the distance from start point to current reconstructed vertex [cm]
+   * all_reco_tracks_dist_from_vertex is a vector of length tracknumber (the number of reco tracks in the event). Each entry in the vector is defined as the reconstructed distance between the reco track start point and the given vertex of the this vertex_tree entry, for a given track in the whole event [cm]
 *  all_reco_showers_dist_from_vertex  (vector<double>*)
+   * all_reco_showers_dist_from_vertex is a vector of length showernumber (the number of reco showers in the event). Each entry in the vector is defined as the reconstructed distance between the reco shower start point and the given vertex of the this vertex_tree entry, for a given shower in the whole event [cm]
 *  all_reco_tracks_bp_dist_from_vertex  (vector<double>*)
+   * this is a vector of length tracknumber (the number of reco tracks in the event). Each entry in the vector is defined as the backward projected distance between the reco track and the given vertex of the this vertex_tree entry, for a given track in the whole event [cm] CHECK THIS WITH MARK!!! xxxxxx
 *  all_reco_showers_bp_dist_from_vertex  (vector<double>*)
-*  closest_asso_shower_dist_to_flashzcenter = 0
+   * this is a vector of length showernumber (the number of reco showers in the event). Each entry in the vector is defined as the backward projected distance between the reco shower and the given vertex of the this vertex_tree entry, for a given shower in the whole event [cm] CHECK THIS WITH MARK!!! xxxxxx Is it impact parameter?? or with respect to point of closest approach???? 
+
+
+------covered thru here--------
+*  closest_asso_shower_dist_to_flashzcenter (double)
+   *
 *  most_energetic_shower_index = 0
+   *
 *  second_most_energetic_shower_index = 0
+   *
 *  shortest_asso_shower_to_vert_dist = 0
+   *
 *  summed_associated_helper_shower_energy = 0
+   *
 *  nu_pdg          = 0
+   *
 *  nu_energy       = 0
+   *
 *  lep_pdg         = 0
+   *
 *  lep_energy      = 0
+   *
 *  ccnc            = 0
+   *
 *  mode            = 0
+   *
 *  interaction_type = 0
+   *
 *  exiting_photon_number = 0
+   *
 *  exiting_proton_number = 0
 *  exiting_neutron_number = 0
 *  exiting_electron_number = 0
