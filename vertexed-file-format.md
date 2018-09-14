@@ -101,8 +101,6 @@ Note about event structure:
 *  all_reco_showers_bp_dist_from_vertex  (vector<double>*)
    * this is a vector of length showernumber (the number of reco showers in the event). Each entry in the vector is defined as the backward projected distance between the reco shower and the given vertex of the this vertex_tree entry, for a given shower in the whole event [cm] CHECK THIS WITH MARK!!! xxxxxx Is it impact parameter?? or with respect to point of closest approach???? 
 
-
-------covered thru here--------
 *  closest_asso_shower_dist_to_flashzcenter (double) [cm]
     * Shortest Z-axis distance between an in-beam-gate reconstructed flash and a shower associated with this reco-vertex. Calculated by for each shower by finding the shower projection on the Z-axis from the shower start on the Z-axis to (reco_shower_startz) to reco_shower_startz + reco_shower_dirz*reco_shower_length, if the closest flash z-position is within these two points the distance = 0 else the distance is between flash z-position and closest of the two points. The shortest distance of all associated shower, reconstructed flash combinations is the value of closest_asso_shower_dist_to_flashzcenter.
 *  most_energetic_shower_index (int)
