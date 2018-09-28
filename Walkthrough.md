@@ -13,7 +13,7 @@ Note that there is different .fcl for different types of files
 * FillLightEventData.fcl
 * FillLightEventMCIntime.fcl
 
-# Latest Tar'd up version for use with project.py
+## Latest Tar'd up version for use with project.py
 Latest tar'd up local products (for uboonecode v06_26_01_22) can be found at:
 ```
 /pnfs/uboone/persistent/users/markross/tars/tar_markross_deltarad_v1.0.tar
