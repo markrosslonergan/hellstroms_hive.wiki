@@ -20,7 +20,8 @@ Latest tar'd up local products (for uboonecode v06_26_01_22) can be found at:
 ```
 
 ## Example .xml file for use with project.py
-You can find a simple 1-job test run at 
+You can find a simple 1-job test run at  
 ```
 /pnfs/uboone/persistent/users/markross/xml_examples/ncdeltaradcosmic_v4.0_fresh.xml
 ```
+**Remember to change the user-id at the start!!**
