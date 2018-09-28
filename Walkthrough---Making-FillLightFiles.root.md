@@ -8,6 +8,8 @@ We need to turn these artroot files into a FillLightFile format. This is done vi
 ```
 lar -c FillLightEventMC.fcl -s /pnfs/uboone/mc/uboone/reconstructed/prod_v06_26_07/prodgenie_common_cosmic_uboone_NCDeltaRadFiltered_reco/reco/prodgenie_common_cosmic_uboone_NCDeltaRadFiltered_753_20180222T020409_gen2_126b199a-a5e7-4b36-b9bb-16fc0f26563c_20180222T213840_reco1_20180222T221241_reco2.root
 ```
+The output of this is a single root file, `FillLightEvent.root`. 
+
 Note that there is different .fcl for different types of files
 * FillLightEventMC.fcl
 * FillLightEventData.fcl
