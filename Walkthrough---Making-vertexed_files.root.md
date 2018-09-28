@@ -1,3 +1,5 @@
 If you don't have a `FillLightEvent.root` file on hand, learn how to make one 
 [HERE](https://github.com/markrosslonergan/hellstroms_hive/wiki/Walkthrough---Making-FillLightFiles.root)
 
+This document will go though whats needed to go from this `FillLightEvent.root` file and perform vertexing, resulting in a `vertexed.root` file
+
