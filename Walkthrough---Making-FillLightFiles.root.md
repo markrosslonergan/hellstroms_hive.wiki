@@ -18,3 +18,9 @@ Latest tar'd up local products (for uboonecode v06_26_01_22) can be found at:
 ```
 /pnfs/uboone/persistent/users/markross/tars/tar_markross_deltarad_v1.0.tar
 ```
+
+## Example .xml file for use with project.py
+You can find a simple 1-job test run at 
+```
+
+```
