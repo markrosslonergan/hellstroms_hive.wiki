@@ -11,3 +11,9 @@ This document will go though whats needed to go from this `FillLightEvent.root` 
 ./RunVertexReconstruction -i <input_fillightfile.root> -o <output directory> -f <flash_type>
 ```
 where `<flash_type>` can be  `Data`, `MC`, `Overlay`, `BNBext`
+
+
+so for example
+```
+./RunVertexReconstruction -i /pnfs/uboone/persistent/users/markross/single_photon_persistent_data/fill_light_files/bnbcosmic/6308771_52/FillLightEvent.root -o ./ -f MC
+``
