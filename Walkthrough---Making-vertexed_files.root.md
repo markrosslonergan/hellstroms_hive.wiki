@@ -20,8 +20,17 @@ so for example
 
 So thats how you run over a single file. Say now you want to run over lots of files.. Well here is a very simple script 
 
-```/pnfs/uboone/persistent/users/markross/xml_examples/run_all_vertex.sh```
+```
+/pnfs/uboone/persistent/users/markross/xml_examples/run_all_vertex.sh
+```
+This takes as an imput the filesana.list produced in your BOOK directory when you run --checkana. Copy this to your location where your RunVertexReconstruction is and modify it to set the output where you want and what flash timing you want (this step important!!). The fileana.list can be found
 
 ```
 ./run_all_vertex.sh filesana.list
 ```
+
+If the fileana.list is very long, you might want to split it up (e.g by lines of 100)
+```
+split -l 100 fileana.list fileana.list.a
+```
+you can then run each one separately in a different GPVM
