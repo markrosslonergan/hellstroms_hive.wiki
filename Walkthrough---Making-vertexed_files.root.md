@@ -5,7 +5,7 @@ This document will go though whats needed to go from this `FillLightEvent.root` 
 
 
 
-## RunVertexReconstruction 
+## RunVertexReconstruction - single file
 
 ```
 ./RunVertexReconstruction -i <input_fillightfile.root> -o <output directory> -f <flash_type>
@@ -17,6 +17,9 @@ so for example
 ```
 ./RunVertexReconstruction -i /pnfs/uboone/persistent/users/markross/single_photon_persistent_data/fill_light_files/bnbcosmic/6308771_52/FillLightEvent.root -o ./ -f MC
 ```
+The output should be in the correct directory and with the correct name, based off the input FillLightFile folder.
+
+## RunVertexReconstruction - multiple files (e.g from project.py)
 
 So thats how you run over a single file. Say now you want to run over lots of files.. Well here is a very simple script 
 
