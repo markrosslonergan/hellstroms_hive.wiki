@@ -17,3 +17,11 @@ so for example
 ```
 ./RunVertexReconstruction -i /pnfs/uboone/persistent/users/markross/single_photon_persistent_data/fill_light_files/bnbcosmic/6308771_52/FillLightEvent.root -o ./ -f MC
 ```
+
+So thats how you run over a single file. Say now you want to run over lots of files.. Well here is a very simple script 
+
+```/pnfs/uboone/persistent/users/markross/xml_examples/run_all_vertex.sh```
+
+```
+./run_all_vertex.sh filesana.list
+```
