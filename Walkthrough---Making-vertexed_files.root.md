@@ -3,3 +3,11 @@ If you don't have a `FillLightEvent.root` file on hand, learn how to make one
 
 This document will go though whats needed to go from this `FillLightEvent.root` file and perform vertexing, resulting in a `vertexed.root` file
 
+
+
+## RunVertexReconstruction 
+
+```
+./RunVertexReconstruction -i <input_fillightfile.root> -o <output directory> -f <flash_type>
+```
+where `<flash_type>` can be  `Data`, `MC`, `Overlay`, `BNBext`
