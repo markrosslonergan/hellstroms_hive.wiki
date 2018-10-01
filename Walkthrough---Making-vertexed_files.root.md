@@ -36,4 +36,7 @@ If the fileana.list is very long, you might want to split it up (e.g by lines of
 ```
 split -l 100 fileana.list fileana.list.a
 ```
-you can then run each one separately in a different GPVM
+you can then run each one separately in a different GPVM. The final bunch of vertexed_files.root can then be combined together via the standard root `hadd` command:
+```
+hadd output_vertexed.root RunVertexReconstruction_*root
+```
