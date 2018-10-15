@@ -277,7 +277,7 @@ in a 4x2 cm^2 box surrounding the trunk of the shower on plane0. (More up-to-dat
 *  true_track_ancestor_pdg (vector<int>*)
     * a vector of length reco_asso_tracks. Each entry in the vector is defined as the true pdg of the ancestor of the mcobject the reco track is associated with.
 *  true_track_origin (vector<int>*)
-    * a vector of length reco_asso_tracks. Each entry in the vector is defined as the ``origin'' of the mcobject, 1 for BNB 2 for cosmic
+    * a vector of length reco_asso_tracks. Each entry in the vector is defined as the ``origin'' of the mcobject, 1 for BNB 2 for cosmic. I.e did the track originate from GENIE induced BNB interactions or Corisika generator
 *  true_track_startx (vector<double>*) [cm]
     * a vector of length reco_asso_tracks. Each entry in the vector is defined as the x-component of the true start of the mcobject.
 *  true_track_starty (vector<double>*) [cm]
