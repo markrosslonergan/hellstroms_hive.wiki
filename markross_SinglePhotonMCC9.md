@@ -12,6 +12,7 @@ larana: master
 lardataobj: feature/markross_PID_plus_SinglePhoton
 ```
 
+
 If brand new development area this can be done with commands such as:
 ```
 mrb gitCheckout -t UBOONE_SUITE_v08_00_00_01 ubreco
@@ -19,5 +20,6 @@ mrb gitCheckout -t UBOONE_SUITE_v08_00_00_01 ubreco
 This will leave you in a deteched head state. You then jump onto the corresponding branch by:
 ```
 cd ubreco
+git remote update
 git checkout -b feature/markross_SinglePhotonShowerReco
 ```
