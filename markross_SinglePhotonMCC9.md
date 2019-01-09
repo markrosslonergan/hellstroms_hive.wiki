@@ -1,10 +1,10 @@
-
-at tag `UBOONE_SUITE_V08_00_00_01`
+## Required Products
+At tag `UBOONE_SUITE_V08_00_00_01`
 ```
 ubana: feature/markross_SinglePhotonMCC9
 ubreco: feature/markross_SinglePhotonShowerReco
 ```
-at tag `LARSOFT_SUITE_V08_00_00_01`
+At tag `LARSOFT_SUITE_V08_00_00_01`
 ```
 lardata: feature/wketchum_OverlayG4RefCorrection
 lardataalg: feature/wketchum_OverlayG4RefCorrection
