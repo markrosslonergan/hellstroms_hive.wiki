@@ -54,6 +54,7 @@ for example, and check to see if the branch you want is there.
 Once you've done this for all of the required products, you can jump to ```$MRB_BUILDDIR``` to build all the code you just grabbed. It's recommended you do this on the build machine.
 
 ```
+cd $MRB_BUILDDIR
 mrbsetenv
 mrb i -j16 --generator=ninja
 ```
