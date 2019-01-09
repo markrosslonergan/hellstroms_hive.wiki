@@ -50,6 +50,6 @@ git remote show origin | grep "markross"
 for example, and check to see if the branch you want is there.
 
 
-##Quick Start
+## Quick Start
 coming soon...
 
