@@ -72,6 +72,7 @@ mrbslp
 ```
 If you've made changes and want to recompile:
 ```
-
+cd $MRB_BUILDDIR
+ninja install
 ```
 
