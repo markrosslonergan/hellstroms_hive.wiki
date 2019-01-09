@@ -29,15 +29,15 @@ We then do the following (from inside srcs) for each of the above larsoft and ub
 ```
 mrb gitCheckout -t UBOONE_SUITE_v08_00_00_01 ubreco
 ```
-This will leave you in a deteched head state. You then jump onto the corresponding branch by:
+This will (probably) leave you in a deteched head state. You then jump onto the corresponding branch by:
 ```
 cd ubreco
 git remote update
 git checkout -b feature/markross_SinglePhotonShowerReco origin/feature/markross_SinglePhotonShowerReco
 ```
 
-if your having issues you can make sure you can see the right branch with:
+If your having issues you can make sure you can see the right branch with:
 ```
 git remote show origin | grep "markross"
 ```
-for example
+for example, and check to see if the branch you want is there.
