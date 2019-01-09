@@ -51,6 +51,13 @@ git remote show origin | grep "markross"
 ```
 for example, and check to see if the branch you want is there.
 
+Once you've done this for all of the required products, you can jump to ```$MRB_BUILDDIR``` to build all the code you just grabbed. It's recommended you do this on the build machine.
+
+```
+mrbsetenv
+mrb i -j16 --generator=ninja
+```
+IMPORTANT!: If you aren't on the build machine and you choose to include the ```-j``` flag to specify the number of cores, the maximum you can choose is ```-j4``` . If you exceed this you will by default be running on one.
 
 ## Quick Start
 coming soon...
