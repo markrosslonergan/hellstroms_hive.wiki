@@ -21,5 +21,11 @@ This will leave you in a deteched head state. You then jump onto the correspondi
 ```
 cd ubreco
 git remote update
-git checkout -b feature/markross_SinglePhotonShowerReco
+git checkout -b feature/markross_SinglePhotonShowerReco origin/feature/markross_SinglePhotonShowerReco
 ```
+
+if your having issues you can make sure you can see the right branch with:
+```
+git remote show origin | grep "markross"
+```
+for example
