@@ -17,9 +17,15 @@ source /grid/fermiapp/products/uboone/setup_uboone.sh
 setup ninja v1_8_2
 setup uboonecode v08_00_00_01 -qe17:prof
 ```
+find a nice new clean directory and do
+```mrb newDev```
+This will create a build directory `build_slf6.x86_64`, a local products directory `local_products_XXX` and a source directory `srcs`.
 
+`srcs` is where we pull down source files so lets move in here and grab the necessary files.
 
-If brand new development area this can be done with commands such as:
+```cd srcs```
+
+We then do the following (from inside srcs) for each of the above larsoft and uboonecode products we need. For this example I will use `ubreco`.
 ```
 mrb gitCheckout -t UBOONE_SUITE_v08_00_00_01 ubreco
 ```
