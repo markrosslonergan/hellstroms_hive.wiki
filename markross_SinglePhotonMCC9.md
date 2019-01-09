@@ -61,4 +61,17 @@ mrb i -j16 --generator=ninja
 IMPORTANT!: If you aren't on the build machine and you choose to include the ```-j``` flag to specify the number of cores, the maximum you can choose is ```-j4``` . If you exceed this you will by default be running on one.
 
 ## Quick Start
-coming soon...
+If you've already done all of the above steps, the next time you want to set up this environment just do the following:
+```
+source /grid/fermiapp/products/uboone/setup_uboone.sh 
+setup ninja v1_8_2
+setup uboonecode v08_00_00_01 -qe17:prof
+cd <totally awesome MCC9 Single Photon repo name>
+source localProducts_larsoft_v08_00_00_e17_prof/setup
+mrbslp
+```
+If you've made changes and want to recompile:
+```
+
+```
+
