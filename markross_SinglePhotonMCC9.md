@@ -22,7 +22,7 @@ source /grid/fermiapp/products/uboone/setup_uboone.sh
 setup ninja v1_8_2
 setup uboonecode v08_00_00_01 -qe17:prof
 ```
-In your app directory (```uboone/app/users/$USER```), make an empty directory (for legacy reasons it's recommended that your directory name to reference pizza) and create a new development area with the following:
+In your app directory (```uboone/app/users/$USER```), make an empty directory (for legacy reasons it's recommended that your directory name reference pizza) and create a new development area with the following:
 ```
 mkdir <totally awesome MCC9 Single Photon repo name>
 cd <totally awesome MCC9 Single Photon repo name>
