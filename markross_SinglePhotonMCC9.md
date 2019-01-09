@@ -1,5 +1,5 @@
 ## Getting Setup to Run the Better-Than-Ever Single Photon MCC9 Code
-For each product you will have to checkout the correct tag followed by the branch. See "Required Products" below for the versions. Full instructions on setting up a new repo begin in "Starting From Scratch".
+For each product you will have to checkout the correct tag followed by the branch. See "Required Products" below for the versions. Full instructions on setting up a new repo begin in "Starting From Scratch". If you've already completed the instructions in that step, the next time you want to run the code you can setup the environment again following "Quick Start".
 
 ## Required Products
 At tag `UBOONE_SUITE_V08_00_00_01`
@@ -15,16 +15,20 @@ larana: master
 lardataobj: feature/markross_PID_plus_SinglePhoton
 ```
 ## Starting From Scratch
+First setup uboonecode:
+
 ```
 source /grid/fermiapp/products/uboone/setup_uboone.sh 
 setup ninja v1_8_2
 setup uboonecode v08_00_00_01 -qe17:prof
 ```
-find a nice new clean directory and do
-```mrb newDev```
-This will create a build directory `build_slf6.x86_64`, a local products directory `local_products_XXX` and a source directory `srcs`.
-
-`srcs` is where we pull down source files so lets move in here and grab the necessary files.
+In your app directory (```uboone/app/users/$USER```), make an empty directory and create a new development area with the following:
+```
+mkdir <totally awesome MCC9 Single Photon repo name>
+cd <totally awesome MCC9 Single Photon repo name>
+mrb newDev
+```
+This will create a build directory `build_slf6.x86_64`, a local products directory `local_products_XXX` and a source directory `srcs` inside the directory you just made. `srcs` is where we pull down source files so lets move in here and grab the necessary files:
 
 ```cd srcs```
 
@@ -44,4 +48,8 @@ If you're having issues you can make sure you can see the right branch with:
 git remote show origin | grep "markross"
 ```
 for example, and check to see if the branch you want is there.
+
+
+##Quick Start
+coming soon...
 
