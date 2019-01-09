@@ -4,7 +4,7 @@ Broadly speaking, hellstroms_hive is broken up into two main subsections:
 * **[VertexReconstruction](https://github.com/markrosslonergan/hellstroms_hive/wiki/VertexReconstruction):** Takes as input all pandora tracks and showers, finds possible vertex candidates that contain _at least_ one shower and any number of tracks and saves to a lighter vertexed.root file
 * **[DeltaRad](https://github.com/markrosslonergan/hellstroms_hive/wiki/DeltaRad-:-A-dual-BDT-based-multivariate-analysis-framework):** Takes as input the vertexed.root file produced by VertexReconstruction stage and performs a dual BDT based selection for a given topological and signal criteria. 
 
-Although not part of the hellstroms_hive repo. Here we will disucss the uboonecode that builds the vertexed files
+Although not part of the hellstroms_hive repo. Here we will disucss the MCC9 uboonecode that builds the vertexed files
 * **[feature/markross_SinglePhotonMCC9](https://github.com/markrosslonergan/hellstroms_hive/wiki/markross_SinglePhotonMCC9):** Is the ubana branch that creates the vertexed_singlephoton.root simple files from artroot files.   
 
 
