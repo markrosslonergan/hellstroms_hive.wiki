@@ -11,6 +11,12 @@ lardataalg: feature/wketchum_OverlayG4RefCorrection
 larana: master
 lardataobj: feature/markross_PID_plus_SinglePhoton
 ```
+## Starting from scratch
+```
+source /grid/fermiapp/products/uboone/setup_uboone.sh 
+setup ninja v1_8_2
+setup uboonecode v08_00_00_01 -qe17:prof
+```
 
 
 If brand new development area this can be done with commands such as:
