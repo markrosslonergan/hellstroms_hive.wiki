@@ -1,3 +1,6 @@
+## Getting Setup to Run the Better-Than-Ever Single Photon MCC9 Code
+For each product you will have to checkout the correct tag followed by the branch. See "Required Products" below for the versions. Full instructions on setting up a new repo begin in "Starting From Scratch".
+
 ## Required Products
 At tag `UBOONE_SUITE_V08_00_00_01`
 ```
@@ -11,7 +14,7 @@ lardataalg: feature/wketchum_OverlayG4RefCorrection
 larana: master
 lardataobj: feature/markross_PID_plus_SinglePhoton
 ```
-## Starting from scratch
+## Starting From Scratch
 ```
 source /grid/fermiapp/products/uboone/setup_uboone.sh 
 setup ninja v1_8_2
@@ -36,8 +39,9 @@ git remote update
 git checkout -b feature/markross_SinglePhotonShowerReco origin/feature/markross_SinglePhotonShowerReco
 ```
 
-If your having issues you can make sure you can see the right branch with:
+If you're having issues you can make sure you can see the right branch with:
 ```
 git remote show origin | grep "markross"
 ```
 for example, and check to see if the branch you want is there.
+
