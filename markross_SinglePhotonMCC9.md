@@ -28,7 +28,9 @@ mkdir <totally awesome MCC9 Single Photon repo name>
 cd <totally awesome MCC9 Single Photon repo name>
 mrb newDev
 ```
-This will create a build directory `build_slf6.x86_64`, a local products directory `local_products_XXX` and a source directory `srcs` inside the directory you just made. `srcs` is where we pull down source files so lets move in here and grab the necessary files:
+This will create a build directory `build_slf6.x86_64`, a local products directory `local_products_XXX` and a source directory `srcs` inside the directory you just made. 
+
+`srcs` is where we pull down source files so lets move in here and grab the necessary files:
 
 ```cd srcs```
 
