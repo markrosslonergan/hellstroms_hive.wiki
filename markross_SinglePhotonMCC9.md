@@ -60,6 +60,8 @@ mrb i -j16 --generator=ninja
 ```
 IMPORTANT!: If you aren't on the build machine and you choose to include the ```-j``` flag to specify the number of cores, the maximum you can choose is ```-j4``` . If you exceed this you will by default be running on one.
 
+(You may see a version conflict with larsim when you run ``` mrbsetenv``` but if you resolve this with ```mrb uv``` it should then build.)
+
 ## Quick Start
 If you've already done all of the above steps, the next time you want to set up this environment just do the following:
 ```
