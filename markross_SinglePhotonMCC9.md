@@ -11,7 +11,7 @@ At tag `LARSOFT_SUITE_V08_00_00_01`
 ```
 lardata: feature/wketchum_OverlayG4RefCorrection
 lardataalg: feature/wketchum_OverlayG4RefCorrection
-larana: master
+larana: feature/markross_SinglePhotonTestLarana
 lardataobj: feature/markross_PID_plus_SinglePhoton
 ```
 ## Starting From Scratch
