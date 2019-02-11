@@ -78,6 +78,7 @@ cd $MRB_BUILDDIR
 ninja install
 ```
 
+## A Handy Setup Script ##
 You can also copy and source the following setup script, provided that you're on the build machine (not GPVM):
 ```
 /nashome/a/amogan/single_photon_pizza.sh
