@@ -78,3 +78,68 @@ cd $MRB_BUILDDIR
 ninja install
 ```
 
+You can also copy and source the following setup script, provided that you're on the build machine (not GPVM):
+```
+/nashome/a/amogan/single_photon_pizza.sh
+```
+
+which will do all of this for you automatically! On the off chance this script ever gets renamed/deleted, here's the complete text:
+```
+#!/bin/sh
+# MAKE SURE YOU'RE ON THE BUILD MACHINE K THX BYE
+
+# Initialization 
+source /cvmfs/uboone.opensciencegrid.org/products/setup_uboone.sh
+setup uboonecode v08_00_00_01 -q e17:prof
+setup ninja v1_8_2
+mkdir /uboone/app/users/$USER/single_photon_pizza/
+cd /uboone/app/users/$USER/single_photon_pizza/
+mrb newDev
+source /uboone/app/users/$USER/single_photon_pizza/localProducts_larsoft_v08_00_00_e17_prof/setup
+cd srcs
+
+# Checkout necessary repositories and feature branches
+mrb gitCheckout -t UBOONE_SUITE_v08_00_00_01 ubreco
+cd ubreco
+git remote update
+git checkout -b feature/markross_SinglePhotonShowerReco origin/feature/markross_SinglePhotonShowerReco
+cd ..
+
+mrb gitCheckout -t UBOONE_SUITE_v08_00_00_01 ubana
+cd ubana
+git remote update
+git checkout -b feature/markross_SinglePhotonMCC9 origin/feature/markross_SinglePhotonMCC9
+cd ..
+
+mrb gitCheckout -t LARSOFT_SUITE_v08_00_00_01 lardata
+cd lardata
+git remote update
+git checkout -b feature/wketchum_OverlayG4RefCorrection origin/feature/wketchum_OverlayG4RefCorrection
+cd ..
+
+mrb gitCheckout -t LARSOFT_SUITE_v08_00_00_01 lardataalg
+cd lardataalg
+git remote update
+git checkout -b feature/wketchum_OverlayG4RefCorrection origin/feature/wketchum_OverlayG4RefCorrection
+cd ..
+
+mrb gitCheckout -t LARSOFT_SUITE_v08_00_00_01 larana
+cd larana
+git remote update
+git checkout -b feature/markross_SinglePhotonTestLarana origin/feature/markross_SinglePhotonTestLarana
+cd ..
+
+mrb gitCheckout -t LARSOFT_SUITE_v08_00_00_01 lardataobj
+cd lardataobj
+git remote update
+git checkout -b feature/markross_PID_plus_SinglePhoton origin/feature/markross_PID_plus_SinglePhoton
+cd ..
+
+# Build. Again, BE ON THE BUILD MACHINE, NOT GPVM
+cd $MRB_BUILDDIR
+mrbsetenv
+mrb i -j16 --generator ninja
+mrbslp
+cd /uboone/app/users/$USER/single_photon_pizza
+```
+
