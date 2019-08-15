@@ -1,4 +1,26 @@
-Welcome to the hellstroms_hive wiki!
+Welcome to the HIVE 2.0 wiki!
+
+### Quick Install
+```
+git clone https://github.com/markrosslonergan/hellstroms_hive.git
+cd hellstroms_hive
+git checkout -b feature/markross_hive_v2.0 origin/feature/markross_hive_v2.0
+cd hive
+source gpvm_setup.sh
+cd build
+cmake ..
+make -j4
+```
+
+
+
+
+
+
+
+
+### Everything Below Here is Obsolete! YA
+
 
 Broadly speaking, hellstroms_hive is broken up into two main subsections:
 * **[VertexReconstruction](https://github.com/markrosslonergan/hellstroms_hive/wiki/VertexReconstruction):** Takes as input all pandora tracks and showers, finds possible vertex candidates that contain _at least_ one shower and any number of tracks and saves to a lighter vertexed.root file
