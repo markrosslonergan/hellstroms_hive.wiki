@@ -15,4 +15,4 @@ For all below, dropping the implied `--xml MYXML.xml`
 8.  `./hive -o app` for all, `./hive -o app --bdt 0` for just 1st BDT, `./hive -o app --bdt 0 --file 2` just 1st BDT 3rd file. 
 9.  ./hive -o datamc --response to see the Data-MC BDT Response's
 10. Either choose a cut by eye, or `./hive -o sig` to help motivate a place to cut. 
-11. Place a cut [adding it to the top of the XML] and run, './hive -o datamc --stage 3` to see how it looks. 
+11. Place a cut [adding it to the top of the XML] and run, `./hive -o datamc --stage 3` to see how it looks. 
