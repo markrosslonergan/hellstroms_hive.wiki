@@ -1,5 +1,7 @@
 Welcome to the HIVE 2.0 wiki!
 
+A bad tutorial will be build here: [https://github.com/markrosslonergan/hellstroms_hive/wiki/Hive-v2.0-Tutorial](https://github.com/markrosslonergan/hellstroms_hive/wiki/Hive-v2.0-Tutorial)
+
 ### Quick Install
 ```
 git clone https://github.com/markrosslonergan/hellstroms_hive.git
