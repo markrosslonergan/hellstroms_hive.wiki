@@ -1,34 +1,21 @@
 This is probably obsolete, try here instead: 
 
 
-## Getting Setup to Run the Better-Than-Ever Single Photon MCC9 Code
-For each product you will have to checkout the correct tag followed by the branch. See "Required Products" below for the versions. Full instructions on setting up a new repo begin in "Starting From Scratch". If you've already completed the instructions in that step, the next time you want to run the code you can setup the environment again following "Quick Start".
+## Getting Setup to Single Photon MCC9.1 Analyzer Code
+For each product you will have to checkout the correct tag followed by the branch. Full instructions on setting up a new repo begin in "Starting From Scratch". If you've already completed the instructions in that step, the next time you want to run the code you can setup the environment again following "Quick Start".
 
-## Required Products
-At tag `UBOONE_SUITE_V08_00_00_01`
-```
-ubana: feature/markross_SinglePhotonMCC9
-ubreco: feature/markross_SinglePhotonShowerReco
-```
-At tag `LARSOFT_SUITE_V08_00_00_01`
-```
-lardata: feature/wketchum_OverlayG4RefCorrection
-lardataalg: feature/wketchum_OverlayG4RefCorrection
-larana: feature/markross_SinglePhotonTestLarana
-lardataobj: feature/markross_PID_plus_SinglePhoton
-```
 ## Starting From Scratch
 First setup uboonecode:
 
 ```
 source /grid/fermiapp/products/uboone/setup_uboone.sh 
 setup ninja v1_8_2
-setup uboonecode v08_00_00_01 -qe17:prof
+setup uboonecode v08_00_00_19 -qe17:prof
 ```
-In your app directory (```uboone/app/users/$USER```), make an empty directory (for legacy reasons it's recommended that your directory name reference pizza) and create a new development area with the following:
+In your app directory (```uboone/app/users/$USER```), make an empty directory (Named in some clever scheme) and create a new development area with the following:
 ```
-mkdir <totally awesome MCC9 Single Photon repo name>
-cd <totally awesome MCC9 Single Photon repo name>
+mkdir <your folder name here>
+cd <your folder name here>
 mrb newDev
 ```
 This will create a build directory `build_slf6.x86_64`, a local products directory `local_products_XXX` and a source directory `srcs` inside the directory you just made. 
@@ -37,16 +24,17 @@ This will create a build directory `build_slf6.x86_64`, a local products directo
 
 ```cd srcs```
 
-We then do the following (from inside srcs) for each of the above larsoft and uboonecode products we need. For this example I will use `ubreco`.
+We then do the following (from inside srcs) for each of the required larsfot and uboonecode products we need. Currently this is only `ubana` but has been a larger list in the past. 
 ```
-mrb gitCheckout -t UBOONE_SUITE_v08_00_00_01 ubreco
+mrb gitCheckout -t UBOONE_SUITE_v08_00_00_19 ubana
 ```
 This will (probably) leave you in a deteched head state. You then jump onto the corresponding branch by:
 ```
-cd ubreco
+cd ubana
 git remote update
-git checkout -b feature/markross_SinglePhotonShowerReco origin/feature/markross_SinglePhotonShowerReco
+git checkout -b feature/markross_SinglePhotonMCC9 origin/feature/markross_SinglePhotonMCC9
 ```
+That commands says "make a local branch called feature/markross_SinglePhotonMCC9 which tracks the remote /origin/feature/markross_SinglePhotonMCC9"
 
 If you're having issues you can make sure you can see the right branch with:
 ```
@@ -66,11 +54,11 @@ IMPORTANT!: If you aren't on the build machine and you choose to include the ```
 (You may see a version conflict with larsim when you run ``` mrbsetenv``` but if you resolve this with ```mrb uv``` it should then build.)
 
 ## Quick Start
-If you've already done all of the above steps, the next time you want to set up this environment just do the following:
+If you've already done all of the above steps, the next time you want to set up this environment just do the following (most likely you can put this is a setup script for ease)
 ```
 source /grid/fermiapp/products/uboone/setup_uboone.sh 
 setup ninja v1_8_2
-setup uboonecode v08_00_00_01 -qe17:prof
+setup uboonecode v08_00_00_19 -qe17:prof
 cd <totally awesome MCC9 Single Photon repo name>
 source localProducts_larsoft_v08_00_00_e17_prof/setup
 mrbslp
