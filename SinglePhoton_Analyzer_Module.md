@@ -86,6 +86,14 @@ Example usage:
 lar -c run_SinglePhoton_Overlay.fcl -s /pnfs/uboone/overlay/uboone/reconstructed/prod_v08_00_00_15/prodgenie_bnb_nu_uboone_overlay_mcc9.1_beta/run1_reco2/BeamOffRun-2016_9_13_22_7_1-0007688-00023_20160914T061204_ext_unbiased_20160914T071443_merged_gen_20190427T191944_g4_detsim_mix_r1a_r1b_postdlmctruth_r1c_postwcct_postdlmc_20190621T222037_reco2.root  > Log
 ```
 
-# Grid usage 
+### Grid usage 
+The analyzer needs access to a small root file (for proton length to energy conversion database) so make sure you have this line in your project.py xml:
+```
+<jobsub_start> --append_condor_requirements='(TARGET.HAS_CVMFS_uboone_opensciencegrid_org==true)' -f /pnfs/uboone/resilient/users/markross/tars/proton_conversion.root -f /pnfs/uboone/resilient/user    s/markross/tars/MCC9_channel_list.txt </jobsub_start>
+```
+For an example project.py xml that works, see
+```
+/uboone/app/users/markrl/SinglePhotonMCC9_Mar2019/workingdir/MCC9.1/example_XML_mcc9.1/bnb_overlay_run1_v19.4.xml
+```
 
 
