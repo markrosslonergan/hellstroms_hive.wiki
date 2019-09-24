@@ -1,6 +1,3 @@
-This is probably obsolete, try here instead: 
-
-
 ## Getting Setup to Single Photon MCC9.1 Analyzer Code
 For each product you will have to checkout the correct tag followed by the branch. Full instructions on setting up a new repo begin in "Starting From Scratch". If you've already completed the instructions in that step, the next time you want to run the code you can setup the environment again following "Quick Start".
 
@@ -68,4 +65,27 @@ If you've made changes and want to recompile:
 cd $MRB_BUILDDIR
 ninja install
 ```
+
+## Running the Single Photon MCC9.1 Analyzer Code
+Once setup there is a variety of `.fcl`s available. Most likely your workflow will be 
+```
+Artroot file -> Singlephoton_analyzer -> Simple vertexed_root file -> Hive2.0
+```
+The primary .fcl's are
+```
+run_SinglePhoton_Overlay.fcl
+run_SinglePhoton_BNBext.fcl
+run_SinglePhoton_Data.fcl
+run_SinglePhoton_Dirt.fcl
+run_SinglePhoton_MC.fcl
+```
+
+Example usage:
+
+```
+lar -c run_SinglePhoton_Overlay.fcl -s /pnfs/uboone/overlay/uboone/reconstructed/prod_v08_00_00_15/prodgenie_bnb_nu_uboone_overlay_mcc9.1_beta/run1_reco2/BeamOffRun-2016_9_13_22_7_1-0007688-00023_20160914T061204_ext_unbiased_20160914T071443_merged_gen_20190427T191944_g4_detsim_mix_r1a_r1b_postdlmctruth_r1c_postwcct_postdlmc_20190621T222037_reco2.root  > Log
+```
+
+# Grid usage 
+
 
