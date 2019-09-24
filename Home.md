@@ -2,6 +2,8 @@ Welcome to the HIVE 2.0 wiki!
 
 A bad tutorial will be build here: [https://github.com/markrosslonergan/hellstroms_hive/wiki/Hive-v2.0-Tutorial](https://github.com/markrosslonergan/hellstroms_hive/wiki/Hive-v2.0-Tutorial)
 
+For running the singlephoton analyzer module see here: [https://github.com/markrosslonergan/hellstroms_hive/wiki/SinglePhoton_Analyzer_Module](https://github.com/markrosslonergan/hellstroms_hive/wiki/SinglePhoton_Analyzer_Module)
+
 ### Quick Install
 ```
 git clone https://github.com/markrosslonergan/hellstroms_hive.git
