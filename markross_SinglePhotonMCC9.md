@@ -1,5 +1,5 @@
-This is probably obsolete, try here instead: 
-
+NOTE! This is most likely obsolete, try here instead
+[https://github.com/markrosslonergan/hellstroms_hive/wiki/SinglePhoton_Analyzer_Module](https://github.com/markrosslonergan/hellstroms_hive/wiki/SinglePhoton_Analyzer_Module)
 
 ## Getting Setup to Run the Better-Than-Ever Single Photon MCC9 Code
 For each product you will have to checkout the correct tag followed by the branch. See "Required Products" below for the versions. Full instructions on setting up a new repo begin in "Starting From Scratch". If you've already completed the instructions in that step, the next time you want to run the code you can setup the environment again following "Quick Start".
