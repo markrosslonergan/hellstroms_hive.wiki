@@ -23,7 +23,7 @@ The `name` will appear on the body of the output plots to identify the topology.
 ## BDT Training Variables
 
 # XML Formatting Tips
-There are a few characters that need special formatting for xmls:
+There are a few characters for strings that need special formatting for xmls:
 * `&&` -> `&amp;&amp;`
 * `>` -> `&gt;`
 * `<` -> `&lt;`
