@@ -4,6 +4,16 @@ An XML file defines the topological cuts, pre-selection cuts, the BDT training c
 
 # Components Defined in the XML
 ## Topological Cuts
+The `tag`, `name`, topological definition cuts `def`, and the BDT cut values `bdtcut` are all defined in the `<topology />`. Here is an example for a 1 track + 1 shower topology: 
+
+```<topology tag="1g1pExample2020" name ="1#gamma1p" def = "reco_vertex_size==1 &amp;&amp; reco_asso_showers==1  &amp;&amp; reco_asso_tracks==1" bdtcut = "(0.9,0.8,0.4,0.6,0.5)" />```
+
+The `tag` is a string which corresponds to a specific training. Different topologies should have unique tags, and different trainings of the same topology should also have unique tags. The output files will also have this tag in the file name as an identifier.
+
+The `name` will appear on plots.
+
+
+
 ## BDT Files to Plot
 ### MC BDT Files
 ### Data BDT Files
