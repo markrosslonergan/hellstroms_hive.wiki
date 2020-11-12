@@ -36,9 +36,11 @@ The `unit` is the x-axis label and will also be in the filename of the output fi
 
 The `type` is the data type i.e. "d" corresponds to double, "i" corresponds to int.
 
-The `training` option signals which if any of the BDTs use this variable as a training variable. In this example it is set to `01`, indicating that the first two BDTs (b = 0 and b = 1) use this variable for training. `training  = "0"` or `training = "1"` could be used to set this as a training variable for a single BDT. `training = ""` means that the variable is not trained on by any BDT.
+The `training` option signals which if any of the BDTs use this variable as a training variable. In this example it is set to `01`, indicating that the first two BDTs (b = 0 and b = 1) use this variable for training. `training  = "0"` or `training = "1"` could be used to set this as a training variable for only one of the BDTs. `training = ""` means that the variable is not trained on by any BDT.
 
 Optional additions include `logplot`. `logplot = "true"` sets the y-axis to log scale.
+
+Another optional addition is `group`. This can be used for plotting a specific variable or group of variables. For example, you can add `group = "7"` to one or more variables and then plot only these variables with the `stack` or `datamc` options, i.e. `hive -o datamc -s <stage> -g7 --xml <XML>`.
 
 # XML Formatting Tips
 There are a few characters for strings that need special formatting for xmls:
