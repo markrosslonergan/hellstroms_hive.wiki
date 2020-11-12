@@ -25,8 +25,18 @@ The `bdtcut` lists the BDT cut values sequentially, which should be in the range
 ## BDT Training Variables
 
 Each variable is defined in a `<var />` which can be set to either training or spectator (plotting only). Here is an example training variable:
+
 `<var def = "reco_shower_nuscore[0]" binning = "(18, 0, 1)" unit = "Neutrino Slice Score" type = "d" training="01"/>`
 
+The `def` is a string which defines the variable in terms of variables in the vertexed file.
+
+The `binning` is a string in the root TH1 format for binning, i.e. (# bins, min x, max x).
+
+The `unit` is the x-axis label and will also be in the filename of the output file.
+
+The `type` is the data type i.e. "d" corresponds to double, "i" corresponds to int.
+
+Optional additions include `logplot`.
 
 # XML Formatting Tips
 There are a few characters for strings that need special formatting for xmls:
