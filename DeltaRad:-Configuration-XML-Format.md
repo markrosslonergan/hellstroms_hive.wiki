@@ -10,7 +10,7 @@ The `tag`, `name`, topological definition cuts `def`, and the BDT cut values `bd
 
 The `tag` is a string which corresponds to a specific training. Different topologies should have unique tags, and different trainings of the same topology should also have unique tags. The output files will also have this tag in the file name as an identifier.
 
-The `name` will appear on plots.
+The `name` will appear on the body of the output plots to identify the topology.
 
 
 
@@ -21,5 +21,13 @@ The `name` will appear on plots.
 ## BDT Training Files
 ## BDT Configuration
 ## BDT Training Variables
+
+# XML Formatting Tips
+There are a few characters that need special formatting for xmls:
+* `&&` -> `&amp;&amp;`
+* `>` -> `&gt;`
+* `<` -> `&lt;`
+
+You can also use LaTeX formatting by replacing `\`with `#`. For example `\nu_{\mu}` can be written using `#nu_{#mu}`.
 
 # Troubleshooting Common Problems
