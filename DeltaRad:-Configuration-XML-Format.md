@@ -6,13 +6,15 @@ An XML file defines the topological cuts, pre-selection cuts, the BDT training c
 ## Topological Cuts
 The `tag`, `name`, topological definition cuts `def`, and the BDT cut values `bdtcut` are all defined in the `<topology />`. Here is an example for a 1 track + 1 shower topology: 
 
-```<topology tag="1g1pExample2020" name ="1#gamma1p" def = "reco_vertex_size==1 &amp;&amp; reco_asso_showers==1  &amp;&amp; reco_asso_tracks==1" bdtcut = "(0.9,0.8,0.4,0.6,0.5)" />```
+```<topology tag="1g1pExample2020" name ="1#gamma1p" def = "reco_vertex_size==1 &amp;&amp; reco_asso_showers==1  &amp;&amp; reco_asso_tracks==1" bdtcut = "(0.901,0.863)" />```
 
 The `tag` is a string which corresponds to a specific training. Different topologies should have unique tags, and different trainings of the same topology should also have unique tags. The output files will also have this tag in the file name as an identifier.
 
-The `name` will appear on the body of the output plots to identify the topology.
+The `name` is also a string that will appear on the body of the output plots to identify the topology.
 
+The `def` is the cut which is applied to all events for the topological definition. Typically this includes a cut on the number of tracks and showers, but it can also include any of the variables defined in the vertexed root files.
 
+The `bdtcut` lists the BDT cut values sequentially, which should be in the range [0.0,1.0]. In the example above there are two BDTs, for the first the cut is `0.901` and for the second the cut is `0.863`. The ordering of the BDTs is set by the order in which they are listed in the XML. For first two stages, 0 and 1/topological and precuts, the values of the BDT cuts are not important since the BDT scores are not used for these stages.
 
 ## BDT Files to Plot
 ### MC BDT Files
