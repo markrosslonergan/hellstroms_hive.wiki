@@ -14,7 +14,7 @@ The `name` is also a string that will appear on the body of the output plots to 
 
 The `def` is the cut which is applied to all events for the topological definition. Typically this includes a cut on the number of tracks and showers, but it can also include any of the variables defined in the vertexed root files.
 
-The `bdtcut` lists the BDT cut values sequentially, which should be in the range [0.0,1.0]. In the example above there are two BDTs, for the first the cut is `0.901` and for the second the cut is `0.863`. The ordering of the BDTs is set by the order in which they are listed in the XML. For first two stages, 0 and 1/topological and precuts, the values of the BDT cuts are not important since the BDT scores are not used for these stages.
+The `bdtcut` lists the BDT cut values sequentially, which should be in the range [0.0,1.0]. In the example above there are two BDTs, for the first the cut is `0.901` and for the second the cut is `0.863`. The ordering of the BDTs is set by the order in which they are listed in the XML. For first two stages, topological and precuts (0 and 1 respectively), the values of the BDT cuts are not important since the BDT scores are not used for these stages.
 
 ## BDT Files to Plot
 ### MC BDT Files
@@ -23,6 +23,10 @@ The `bdtcut` lists the BDT cut values sequentially, which should be in the range
 ## BDT Training Files
 ## BDT Configuration
 ## BDT Training Variables
+
+Each variable is defined in a `<var />` which can be set to either training or spectator (plotting only). Here is an example training variable:
+`<var def = "reco_shower_nuscore[0]" binning = "(18, 0, 1)" unit = "Neutrino Slice Score" type = "d" training="01"/>`
+
 
 # XML Formatting Tips
 There are a few characters for strings that need special formatting for xmls:
