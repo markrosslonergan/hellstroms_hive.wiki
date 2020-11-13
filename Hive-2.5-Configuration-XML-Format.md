@@ -48,6 +48,6 @@ There are a few characters for strings that need special formatting for xmls:
 * `>` -> `&gt;`
 * `<` -> `&lt;`
 
-You can also use LaTeX formatting by replacing `\`with `#`. For example `\nu_{\mu}` can be written using `#nu_{#mu}`.
+You can also use LaTeX formatting for text by replacing `\`with `#`. For example `\nu_{\mu}` can be written using `#nu_{#mu}`.
 
 # Troubleshooting Common Problems
