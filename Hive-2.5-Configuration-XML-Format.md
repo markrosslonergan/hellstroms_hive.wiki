@@ -42,6 +42,8 @@ One optional addition is `logplot`: `logplot = "true"` sets the y-axis to log sc
 
 Another optional addition is `group`. This can be used for plotting a specific variable or group of variables. For example, you can add `group = "7"` to one or more variables and then plot only these variables with the `stack` or `datamc` options with the `-g` flag, i.e. `hive -o datamc -s <stage> -g7 --xml <XML>`.
 
+**It is very important to know that when you run `-o app` the order of the training variables must be identical to the order they were when `-o train` was run.** For this reason it's recommended to have a separate training and plotting xml.
+
 # XML Formatting Tips
 There are a few characters for strings that need special formatting for xmls:
 * `&&` -> `&amp;&amp;`
