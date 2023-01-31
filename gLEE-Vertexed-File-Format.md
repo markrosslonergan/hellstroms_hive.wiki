@@ -9,7 +9,9 @@
      * Despite the name does NOT save the  "eventweight" class as mentioned above, instead it contains all MCFlux and GTruth information required to **rebuild** the artroot structures and run reweighting on a vertexed file. Not used as much, but the GTruth info saved is often very useful.
 * geant4_tree
      * Contains information from the Geant4 simulation stage. Note, this is often MANY particles and so is not saved by default in many vertexed files
-* pot_tree
+* ~~pot_tree~~
+     * **Depreciated**, not in use anymore 
+* ~~ncdelta_slice_tree~~
      * **Depreciated**, not in use anymore 
 
 # **vertex_tree**
