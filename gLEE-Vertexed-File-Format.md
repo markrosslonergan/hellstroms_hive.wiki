@@ -1,8 +1,8 @@
 # What TTree's are in a gLEE vertexed file? 
 * vertex_tree
-     * The primary event-level TTree containing all info about reconstructed tracks/showers.
+     * The primary event-level TTree containing all info about reconstructed tracks/showers. The main tree that you would be using for performing analyses. 
 * run_subrun_tree
-     * A list f all sub-runs with associated POT. 
+     * A list of all sub-runs with associated POT that went into building this file.
 * true_eventweight_tree
      * contains the standard uboone "eventweight" class structure of `std::map<std::string, std::vector<double>> ` for all simulated reweighable systematics (e.g flux/xs) that was processed.
 * eventweight_tree
