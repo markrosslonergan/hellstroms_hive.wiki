@@ -288,20 +288,32 @@ This is the primary info for all recob::showers in the event. Everything is a ve
 Shower charge and energy info below
 
 * reco_shower_dQdx_plane0 = (vector<vector<double> >* )0x8ecdf40
+  * The dQ/dx for each hit within Ncm (usually 4cm) of the shower start, on plane0. The outer vector is over reco_asso_showers, and inner over all hits in that shower.
 * reco_shower_dQdx_plane1 = (vector<vector<double> >* )0x8ecf630
+  * Same as above for plane1
 * reco_shower_dQdx_plane2 = (vector<vector<double> >* )0x8f6cef0
+  * Same as above for plane2
 * reco_shower_dEdx_plane0 = (vector<vector<double> >* )0x8f6d300
+  * Same as above for plane0, except conversion from Q (charge) to Energy in MeV
 * reco_shower_dEdx_plane1 = (vector<vector<double> >* )0x8f8d770
+  * Same as above for plane1
 * reco_shower_dEdx_plane2 = (vector<vector<double> >* )0x8f9dc00
+  * Same as above for plane2
 * reco_shower_dEdx_plane0_median = (vector<double>* )0x8f9e010
+  * The Median dE/dx of the dE/dx's calculated above for first Ncm (usually 4cm) (of length reco_asso_showers). This is a single number per shower. 
 * reco_shower_dEdx_plane1_median = (vector<double>* )0x8fbe690
+  * Same as above for plane1
 * reco_shower_dEdx_plane2_median = (vector<double>* )0x8fbea20
+  * Same as above for plane2
 * reco_shower_angle_wrt_wires_plane0 = (vector<double>* )0x8fdf490
+  * The approx angle the shower makes projected onto plane0, and then the angle w.r.t the wire angle (i.e +-60 and 90).
 * reco_shower_angle_wrt_wires_plane1 = (vector<double>* )0x8fdf840
 * reco_shower_angle_wrt_wires_plane2 = (vector<double>* )0x9000340
 * reco_shower_dEdx_amalgamated = (vector<double>* )0x90006f0
+  * If shower is within 10 degrees of wires on plane2 use the plane (0 or 1) with which the shower makes the largest angle. Not used very often anymore. 
 * reco_shower_dEdx_amalgamated_nhits = (vector<int>* )0x9021170
 * reco_shower_dQdx_plane0_median = (vector<double>* )0x9021520
+  * Series of values calculated from the above vectors
 * reco_shower_dQdx_plane1_median = (vector<double>* )0x9041f30
 * reco_shower_dQdx_plane2_median = (vector<double>* )0x90422c0
 * reco_shower_dEdx_plane0_mean = (vector<double>* )0x9062d30
@@ -331,7 +343,11 @@ Shower charge and energy info below
 * reco_shower_is_nuslice = (vector<bool>* )0x91ed6e0
 * reco_shower_trackscore = (vector<double>* )0x91eda60
 * reco_shower_pfparticle_pdg = (vector<double>* )0x91edce0
+
+Shower3D info below
+
 * reco_shower3d_exists = (vector<int>* )0x920e8c0
+  * Shower3D is an alternative reconstruction that takes as input Pandora recob::Showers and does another pass. They do not always exist.This is a binary yes/no for a shower3D to exist for a give recob::Shower. 
 * reco_shower3d_length = (vector<double>* )0x922f310
 * reco_shower3d_opening_angle = (vector<double>* )0x922f6a0
 * reco_shower3d_dirx = (vector<double>* )0x92500e0
@@ -351,16 +367,26 @@ Shower charge and energy info below
 * reco_shower3d_energy_plane1 = (vector<double>* )0x9336310
 * reco_shower3d_energy_plane2 = (vector<double>* )0x93366a0
 * reco_shower3d_dEdx_plane0 = (vector<double>* )0x9357110
+   *Unlike recob::Showers above, the dEdx here is a single number precalcuated by the shower3D reconstruction
 * reco_shower3d_dEdx_plane1 = (vector<double>* )0x93574a0
 * reco_shower3d_dEdx_plane2 = (vector<double>* )0x9377f10
+
+Similar to shower3D, shower kalman is another reconstruction where the trunk of a shower is fit to a track (using kalman fitter) in order to extract another form of dEdx. Info below
+
 * reco_shower_kalman_exists = (vector<double>* )0x93782a0
+  * Does this shower have a valid kalman shower equivalent? 
 * reco_shower_kalman_dEdx_plane0_median = (vector<double>* )0x9398d10
+  * The median dEdx of the track that is associated with the shower trunk, on plane 0
 * reco_shower_kalman_dEdx_plane1_median = (vector<double>* )0x93990c0
 * reco_shower_kalman_dEdx_plane2_median = (vector<double>* )0x93b9bc0
 * reco_shower_kalman_dEdx_allplane_median = (vector<double>* )0x93b9f70
+  * All plane is a weighted average of plane0,1 and 2 above. Weighted by the angle the shower makes w.r.t each plane. Plane 2 is given a x20 boost to its weight so that it dominates, but when it does not exist, the other planes play a role. 
 * reco_shower_kalman_dEdx_plane0_mean = (vector<double>* )0x93daa10
 * reco_shower_kalman_dEdx_plane1_mean = (vector<double>* )0x93dadc0
 * reco_shower_kalman_dEdx_plane2_mean = (vector<double>* )0x93fb860
+
+Simulated MC information below
+
 * sim_shower_matched = (vector<int>* )0x93fbc10
 * sim_shower_energy = (vector<double>* )0x941c620
 * sim_shower_kinetic_energy = (vector<double>* )0x941c9b0
