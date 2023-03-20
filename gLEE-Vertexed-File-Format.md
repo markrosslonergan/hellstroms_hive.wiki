@@ -19,6 +19,7 @@ As with any older file format, several variables are depreciated but kept in to 
 
 ### vertex_tree: Global and vertex objects
 * run_number      = 7008
+  * Self explanatory. Although worth noting that this is the RSE of the overlay used, not from the MC generation.
 * subrun_number   = 1470
 * event_number    = 73501
 * ~~pot_per_event   = 0~~ 
@@ -112,7 +113,7 @@ Truth level information on the neutrino scattering event.
 * mctruth_nu_vertex_x = 43.4837
 * mctruth_nu_vertex_y = -75.4874
 * mctruth_nu_vertex_z = 527.547
-    * Note the vertex positions here have been corrected for space charge effect so you can compare directly to reco objectes. If you want uncorrected, please use `eventweight_tree` `MCFlux` objects
+    * Note the vertex positions here have been corrected for space charge effect so you can compare directly to reco objects. If you want uncorrected, please use `eventweight_tree` `MCFlux` objects
 * mctruth_reco_vertex_dist = 0.164073
 * mctruth_lepton_pdg = 11
 * mctruth_lepton_E = 2.04678
