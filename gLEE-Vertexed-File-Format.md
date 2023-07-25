@@ -10,9 +10,9 @@
 * geant4_tree
      * Contains information from the Geant4 simulation stage. Note, this is often MANY particles and so is not saved by default in many vertexed files
 * ~~pot_tree~~
-     * **Depreciated**, not in use anymore 
+     * **Deprecated**, not in use anymore 
 * ~~ncdelta_slice_tree~~
-     * **Depreciated**, not in use anymore 
+     * **Deprecated**, not in use anymore 
 
 # **vertex_tree**
 As with any older file format, several variables are depreciated but kept in to be backward compatible. Some are self explanatory. 
