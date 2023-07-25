@@ -9,6 +9,8 @@
      * Despite the name does NOT save the  "eventweight" class as mentioned above, instead it contains all MCFlux and GTruth information required to **rebuild** the artroot structures and run reweighting on a vertexed file. Not used as much, but the GTruth info saved is often very useful.
 * geant4_tree
      * Contains information from the Geant4 simulation stage. Note, this is often MANY particles and so is not saved by default in many vertexed files
+* **Optional**: simple_tree
+     * If passed through hive already, this is a summary tree with useful BDT and POT normalization parameters. Can be friended with mast vertex_tree. simple_pot_weight is the primary weight that encompasses all other.
 * ~~pot_tree~~
      * **Deprecated**, not in use anymore 
 * ~~ncdelta_slice_tree~~
