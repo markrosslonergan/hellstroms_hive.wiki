@@ -1,4 +1,4 @@
-# What TTree's are in a gLEE vertexed file? 
+# What TTree's are in a gLEE vertexed file? (usually in a directory singlephoton/singlephotonana)
 * vertex_tree
      * The primary event-level TTree containing all info about reconstructed tracks/showers. The main tree that you would be using for performing analyses. 
 * run_subrun_tree
@@ -708,4 +708,25 @@ This is the primary info for all recob::Tracks in the event. Most things are a v
 * trackstub_num_candidate_groups = 20
 * grouped_trackstub_candidate_indices = (vector<vector<double> >* )0x899cd60
 * trackstub_candidate_group_timeoverlap_fraction = (vector<double>* )0x89dd1e0
+
+
+
+# **simple_tree**
+This tree is missing from "bare" vertexed files and only exists for ones that have been processed and passed though a particular selection/BDT chain
+
+* simple_weight  
+    * All weights applied OTHER than the POT
+* simple_pot_weight 
+    * The POT scaled weight containing all tunes, splines and other weights. The only weight needed to create a data normalized plot
+* original_entry  
+    * If file was created from a higher order file, the original index (mainly for Flat/Unflat)
+* training_flag  
+    * a new variable to track training
+* simple_2g0p_NextGen_v4COSMIC_mva
+* simple_2g0p_NextGen_v4BNB_mva 
+    * depending on the analysis, this will be a collection of scored BDT's
+* ~~simple_variable  ~~ 
+    * depreciated
+
+
 
